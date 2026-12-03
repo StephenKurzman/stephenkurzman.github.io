@@ -65,12 +65,12 @@
     }
 
     /* Portrait photo rows (same spacing and captions as the Bus page) */
-    .image-pair.tall img { aspect-ratio: 3/4; }
+    .image-pair.tall img { aspect-ratio: 3/4; height: auto; }
     .image-trio, .image-quad { display: grid; gap: 28px; margin-top: 54px; }
     .image-trio { grid-template-columns: repeat(3, 1fr); }
     .image-quad { grid-template-columns: repeat(4, 1fr); }
     .image-trio figure, .image-quad figure { min-width: 0; }
-    .image-trio img, .image-quad img { aspect-ratio: 3/4; height: 100%; object-fit: cover; }
+    .image-trio img, .image-quad img { aspect-ratio: 3/4; height: auto; object-fit: cover; }
     .image-trio.docs img { object-fit: contain; background: #f4f4f4; padding: 18px; }
     .grid-caption { margin-top: 14px; }
     .hero-image img { object-position: 50% 58%; }
