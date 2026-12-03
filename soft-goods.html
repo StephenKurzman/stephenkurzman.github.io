@@ -3,319 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soft Goods & Physical Product Development | Stephen Kurzman</title>
-  <meta name="description" content="Selected soft-goods and physical product development work by Stephen Kurzman, spanning pattern development, sewn construction, prototype iteration, complex trimmed surfaces, and repeatable production.">
-
+  <title>Soft Goods &amp; Physical Product Development | Stephen Kurzman</title>
+  <meta name="description" content="Hands-on trim work by Stephen Kurzman: patterning, sewn construction, foam and retention on custom interiors, the Kindred EV 911 prototype, and a motorcycle seat line built for production volume.">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: #111;
-      background: #fff;
-      line-height: 1.5;
-    }
+    body { font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; line-height: 1.5; }
     a { color: inherit; text-decoration: none; }
-    img { display: block; width: 100%; height: auto; }
-    .shell { width: min(1280px, 90%); margin: 0 auto; }
-    .measure { max-width: 790px; }
+    img { display: block; width: 100%; }
+    .container { width: min(1200px, 90%); margin: 0 auto; }
 
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 30px 0;
-      border-bottom: 1px solid #ddd;
-    }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 30px 0; border-bottom: 1px solid #ddd; }
     .name { font-size: 20px; font-weight: 700; letter-spacing: .02em; }
     nav { display: flex; gap: 28px; font-size: 13px; letter-spacing: .10em; }
-    nav a:hover, .back:hover, .next a:hover { opacity: .55; }
+    nav a:hover { opacity: .55; }
 
-    .intro {
-      padding: 70px 0 54px;
-      max-width: 1000px;
-    }
-    .back {
-      display: inline-block;
-      margin-bottom: 48px;
-      font-size: 11px;
-      letter-spacing: .14em;
-      color: #666;
-    }
-    .eyebrow {
-      font-size: 12px;
-      letter-spacing: .16em;
-      margin-bottom: 18px;
-    }
-    h1 {
-      font-size: clamp(44px, 6.4vw, 80px);
-      line-height: 1.02;
-      letter-spacing: -.04em;
-      font-weight: 600;
-      margin-bottom: 28px;
-      max-width: 1050px;
-    }
-    .intro-copy {
-      font-size: clamp(19px, 2vw, 26px);
-      line-height: 1.55;
-      color: #444;
-      max-width: 880px;
-    }
+    .project-head { padding: 70px 0 48px; }
+    .back { display: inline-block; margin-bottom: 42px; font-size: 11px; letter-spacing: .14em; color: #555; }
+    .kicker { font-size: 12px; letter-spacing: .16em; margin-bottom: 18px; }
+    h1 { max-width: 980px; font-size: clamp(42px, 6vw, 76px); line-height: 1.03; font-weight: 600; letter-spacing: -.035em; margin-bottom: 28px; }
+    .intro { max-width: 830px; color: #444; font-size: clamp(19px, 2vw, 26px); line-height: 1.5; }
 
-    .hero {
-      margin-bottom: 118px;
-    }
-    .hero img {
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
-    .hero-caption {
-      margin-top: 12px;
-      font-size: 11px;
-      letter-spacing: .08em;
-      color: #777;
-    }
+    .hero-image { margin-bottom: 74px; aspect-ratio: 16/9; overflow: hidden; background: #eee; }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; }
 
-    .story {
-      padding: 18px 0 120px;
-    }
-    .story + .story { padding-top: 20px; }
+    .meta-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; padding: 28px 0 70px; border-top: 1px solid #ddd; }
+    .meta-label { font-size: 10px; letter-spacing: .14em; color: #777; margin-bottom: 7px; }
+    .meta-value { font-size: 15px; line-height: 1.5; }
 
-    .story-head {
-      display: grid;
-      grid-template-columns: 150px minmax(0, 1fr);
-      gap: 28px;
-      margin-bottom: 54px;
-      align-items: start;
-    }
-    .story-index {
-      font-size: 11px;
-      letter-spacing: .15em;
-      color: #777;
-      padding-top: 8px;
-    }
-    .story-title {
-      font-size: clamp(31px, 4vw, 54px);
-      line-height: 1.08;
-      letter-spacing: -.03em;
-      font-weight: 600;
-      max-width: 900px;
-    }
-    .story-copy {
-      margin-top: 22px;
-      max-width: 790px;
-      font-size: 17px;
-      line-height: 1.75;
-      color: #444;
-    }
+    .section { padding: 76px 0; border-top: 1px solid #ddd; }
+    .section-label { font-size: 11px; letter-spacing: .16em; margin-bottom: 30px; }
+    .two-col { display: grid; grid-template-columns: .9fr 1.6fr; gap: 80px; align-items: start; }
+    .section h2 { font-size: clamp(30px, 3.2vw, 48px); line-height: 1.08; letter-spacing: -.025em; font-weight: 600; }
+    .body-copy { max-width: 760px; color: #444; font-size: 17px; line-height: 1.75; }
 
-    .full { margin-top: 38px; }
-    .full img { max-height: 940px; object-fit: cover; }
+    .image-full { margin: 54px 0 18px; }
+    .image-full img { max-height: 780px; object-fit: cover; }
+    .caption { font-size: 12px; line-height: 1.55; color: #666; max-width: 820px; }
 
-    .duo {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      align-items: start;
-      margin-top: 22px;
-    }
-    .duo.asym { grid-template-columns: 1.22fr .78fr; }
-    .duo.reverse { grid-template-columns: .78fr 1.22fr; }
+    .image-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 54px; }
+    .image-pair figure { min-width: 0; }
+    .image-pair img { aspect-ratio: 4/3; height: 100%; object-fit: cover; }
+    figure figcaption { margin-top: 12px; font-size: 12px; color: #666; line-height: 1.55; }
 
-    .frame img { width: 100%; }
-    .frame.crop-43 img { aspect-ratio: 4 / 3; object-fit: cover; }
-    .frame.crop-45 img { aspect-ratio: 4 / 5; object-fit: cover; }
+    .decisions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 44px; border-top: 1px solid #ddd; }
+    .decision { padding: 28px 0; border-bottom: 1px solid #ddd; }
+    .decision h3 { font-size: 18px; margin-bottom: 10px; }
+    .decision p { color: #555; font-size: 15px; line-height: 1.65; }
 
-    .caption {
-      margin-top: 11px;
-      max-width: 610px;
-      font-size: 12px;
-      line-height: 1.6;
-      color: #666;
-    }
-    .caption strong { color: #222; font-weight: 700; }
+    .result { max-width: 900px; font-size: clamp(24px, 3vw, 38px); line-height: 1.45; letter-spacing: -.015em; }
 
-    .breath { height: 76px; }
+    .next { padding: 64px 0 76px; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 30px; font-size: 12px; letter-spacing: .12em; }
 
-    .statement {
-      margin: 74px 0 18px;
-      display: grid;
-      grid-template-columns: minmax(0, .8fr) minmax(320px, 1.2fr);
-      gap: 80px;
-      align-items: start;
-    }
-    .statement-label {
-      font-size: 11px;
-      letter-spacing: .15em;
-      color: #777;
-      padding-top: 9px;
-    }
-    .statement-text {
-      font-size: clamp(27px, 3.2vw, 44px);
-      line-height: 1.24;
-      letter-spacing: -.025em;
-      max-width: 860px;
-    }
-
-    .rail {
-      display: grid;
-      grid-template-columns: 1.18fr .82fr;
-      gap: 22px;
-      margin-top: 22px;
-      align-items: stretch;
-    }
-    .rail-main img { height: 100%; min-height: 560px; object-fit: cover; }
-    .rail-stack { display: grid; gap: 22px; }
-    .rail-stack img { height: 100%; min-height: 269px; object-fit: cover; }
-
-    .process-band {
-      margin: 10px 0 122px;
-      background: #f4f4f2;
-      padding: 84px 0 92px;
-    }
-    .process-head {
-      display: grid;
-      grid-template-columns: 150px 1fr;
-      gap: 28px;
-      margin-bottom: 44px;
-    }
-    .process-title {
-      font-size: clamp(28px, 3.5vw, 48px);
-      line-height: 1.1;
-      letter-spacing: -.025em;
-      font-weight: 600;
-    }
-    .process-copy {
-      margin-top: 18px;
-      font-size: 16px;
-      line-height: 1.7;
-      color: #555;
-      max-width: 720px;
-    }
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-    }
-    .process-grid img {
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
-
-    .production-lead {
-      display: grid;
-      grid-template-columns: 1.08fr .92fr;
-      gap: 48px;
-      align-items: end;
-      margin-top: 48px;
-    }
-    .production-lead img {
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
-    .production-note {
-      padding-bottom: 4px;
-      font-size: 17px;
-      line-height: 1.75;
-      color: #444;
-      max-width: 520px;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      margin: 58px 0 52px;
-      border-top: 1px solid #ddd;
-      border-bottom: 1px solid #ddd;
-    }
-    .stat { padding: 26px 28px 28px 0; }
-    .stat + .stat {
-      padding-left: 28px;
-      border-left: 1px solid #ddd;
-    }
-    .stat-value {
-      font-size: clamp(28px, 3vw, 42px);
-      letter-spacing: -.025em;
-      margin-bottom: 8px;
-    }
-    .stat-copy {
-      font-size: 14px;
-      line-height: 1.55;
-      color: #555;
-      max-width: 310px;
-    }
-
-    .mosaic {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 16px;
-    }
-    .mosaic img { aspect-ratio: 4 / 3; object-fit: cover; }
-    .mosaic .tall img { aspect-ratio: 4 / 5; }
-
-    .philosophy {
-      margin-top: 126px;
-      padding: 118px 0 126px;
-      border-top: 1px solid #ddd;
-    }
-    .philosophy-label {
-      font-size: 11px;
-      letter-spacing: .16em;
-      margin-bottom: 34px;
-    }
-    .philosophy-text {
-      max-width: 1080px;
-      font-size: clamp(31px, 4.4vw, 60px);
-      line-height: 1.16;
-      letter-spacing: -.035em;
-      font-weight: 500;
-    }
-
-    .next {
-      padding: 50px 0 72px;
-      border-top: 1px solid #ddd;
-      display: flex;
-      justify-content: space-between;
-      gap: 30px;
-      font-size: 12px;
-      letter-spacing: .12em;
-    }
-
-    @media (max-width: 840px) {
+    @media (max-width: 800px) {
       header { align-items: flex-start; gap: 24px; }
       nav { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
-      .intro { padding-top: 52px; }
-      .hero { margin-bottom: 84px; }
-      .story { padding-bottom: 84px; }
-      .story-head, .process-head, .statement {
-        grid-template-columns: 1fr;
-        gap: 14px;
-      }
-      .duo, .duo.asym, .duo.reverse, .rail, .production-lead,
-      .stats, .mosaic { grid-template-columns: 1fr; }
-      .rail-main img, .rail-stack img { min-height: 0; height: auto; }
-      .process-grid { grid-template-columns: 1fr 1fr; }
-      .stat + .stat {
-        padding-left: 0;
-        border-left: none;
-        border-top: 1px solid #ddd;
-      }
-      .stat { padding: 22px 0; }
-      .process-band { padding: 66px 0 72px; margin-bottom: 90px; }
-      .philosophy { margin-top: 90px; padding: 90px 0 96px; }
+      .project-head { padding-top: 52px; }
+      .meta-grid { grid-template-columns: repeat(2, 1fr); }
+      .two-col { grid-template-columns: 1fr; gap: 24px; }
+      .image-pair, .decisions { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 520px) {
-      .shell { width: min(92%, 1280px); }
-      nav { font-size: 11px; }
-      .process-grid { grid-template-columns: 1fr; }
-      .next { flex-direction: column; }
+    /* Portrait photo rows (same spacing and captions as the Bus page) */
+    .image-pair.tall img { aspect-ratio: 3/4; }
+    .image-trio, .image-quad { display: grid; gap: 28px; margin-top: 54px; }
+    .image-trio { grid-template-columns: repeat(3, 1fr); }
+    .image-quad { grid-template-columns: repeat(4, 1fr); }
+    .image-trio figure, .image-quad figure { min-width: 0; }
+    .image-trio img, .image-quad img { aspect-ratio: 3/4; height: 100%; object-fit: cover; }
+    .grid-caption { margin-top: 14px; }
+    @media (max-width: 800px) {
+      .image-trio, .image-quad { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     }
   </style>
-</head>
 
+</head>
 <body>
-  <div class="shell">
+  <div class="container">
     <header>
       <div class="name"><a href="index.html">STEPHEN KURZMAN</a></div>
       <nav>
@@ -327,239 +91,171 @@
     </header>
 
     <main>
-      <section class="intro">
+      <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
-        <div class="eyebrow">SOFT GOODS · PHYSICAL PRODUCT DEVELOPMENT</div>
-        <h1>Precision begins beneath the surface.</h1>
-        <p class="intro-copy">Selected work showing how I use material behavior, pattern development, sewn construction, foam and substrate relationships, retention, and physical prototyping to resolve soft goods from one-off development through repeatable production.</p>
+        <div class="kicker">CUSTOM STITCHING CO. · KINDRED MOTORWORKS · SOFT GOODS</div>
+        <h1>Soft Goods &amp; Physical Product Development</h1>
+        <p class="intro">Patterning and building complex trim by hand, to a standard where every seam, surface and detail has to be right.</p>
       </section>
 
-      <figure class="hero">
-        <img src="sg-rr-hero.jpg" alt="Finished classic Range Rover interior re-trim">
-        <figcaption class="hero-caption">CLASSIC RANGE ROVER · RE-TRIM & PATTERN DEVELOPMENT</figcaption>
-      </figure>
+      <div class="hero-image"><img src="cs-hero-camaro.jpg" alt="Finished high-end automotive interior by Custom Stitching Co."></div>
 
-      <section class="story">
-        <div class="story-head">
-          <div class="story-index">01 · RANGE ROVER</div>
-          <div>
-            <h2 class="story-title">The best execution can feel original.</h2>
-            <p class="story-copy">This Classic Range Rover was re-trimmed in new materials while preserving the restraint of the original interior. I developed and executed the seat patterns and converted the center console from an exposed molded-plastic component into a cut-and-sewn leather assembly. The objective was not to make the work visually louder, but to make the new construction feel as though it belonged there from the beginning.</p>
-          </div>
+      <section class="meta-grid">
+        <div><div class="meta-label">ROLE</div><div class="meta-value">Pattern development, trim and production</div></div>
+        <div><div class="meta-label">COMPANIES</div><div class="meta-value">Custom Stitching Co. · Kindred Motorworks</div></div>
+        <div><div class="meta-label">SCOPE</div><div class="meta-value">Seats, consoles, door panels, fairings, carpet and headliners</div></div>
+        <div><div class="meta-label">FOCUS</div><div class="meta-value">Patterning · Construction · Foam · Retention · Production</div></div>
+      </section>
+
+      <section class="section">
+        <div class="section-label">01 · CLASSIC RANGE ROVER</div>
+        <div class="two-col">
+          <h2>The best new work looks like it was always there.</h2>
+          <div class="body-copy">This Classic Range Rover was re-trimmed in new materials, keeping the restraint of the original interior. I developed the seat patterns and rebuilt the center console, turning an exposed molded-plastic part into a cut-and-sewn leather assembly. The goal was simple: new construction that feels like it belonged from the start.</div>
         </div>
-
-        <div class="duo asym">
-          <figure class="frame crop-43">
+        <div class="image-pair tall">
+          <figure>
             <img src="sg-rr-substrate.jpg" alt="Range Rover original seat foam and substrate">
-            <figcaption class="caption">Original substrate and foam established the hard points for the new trim system.</figcaption>
+            <figcaption>The original foam and substrate set the hard points for the new trim.</figcaption>
           </figure>
-          <figure class="frame crop-45">
+          <figure>
             <img src="sg-rr-seat.jpg" alt="Finished Range Rover leather seat">
-            <figcaption class="caption"><strong>Pattern tuning.</strong> New material behavior and topstitched welting required seam geometry to be refined so the finished surfaces would lay naturally.</figcaption>
+            <figcaption><strong>Pattern tuning.</strong> The new material and topstitched welting needed refined seam geometry so every surface would lie naturally.</figcaption>
           </figure>
         </div>
-
-        <div class="statement">
-          <div class="statement-label">MOLDED PART → SOFT TRIM</div>
-          <div class="statement-text">The center console had never been designed to accommodate seams, material thickness, or cut-and-sew construction.</div>
-        </div>
-
-        <div class="duo">
-          <figure class="frame crop-43">
+        <div class="image-pair">
+          <figure>
             <img src="sg-rr-console-original.jpg" alt="Original molded Range Rover center console">
+            <figcaption>The original molded console was never designed for seams, material thickness or cut-and-sew construction.</figcaption>
           </figure>
-          <figure class="frame crop-43">
+          <figure>
             <img src="sg-rr-console-trim.jpg" alt="Range Rover center console re-developed in leather">
-            <figcaption class="caption">The trim pattern was developed from scratch around an existing hard part with no original allowance for upholstery.</figcaption>
+            <figcaption>I developed the pattern from scratch around a hard part with no allowance for upholstery.</figcaption>
           </figure>
         </div>
-
-        <div class="duo reverse">
-          <figure class="frame crop-43">
-            <img src="sg-rr-rear-detail.jpg" alt="Finished Range Rover rear seating detail">
-          </figure>
-          <figure class="frame crop-43">
-            <img src="sg-rr-rear.jpg" alt="Finished Range Rover rear seating">
-          </figure>
+        <div class="image-trio">
+          <figure><img src="sg-rr-hero.jpg" alt="Finished classic Range Rover interior re-trim"></figure>
+          <figure><img src="sg-rr-rear-detail.jpg" alt="Finished Range Rover rear seating detail"></figure>
+          <figure><img src="sg-rr-rear.jpg" alt="Finished Range Rover rear seating"></figure>
         </div>
+        <p class="caption grid-caption">The finished interior: new materials, with the restraint of the original.</p>
       </section>
 
-      <section class="story">
-        <div class="story-head">
-          <div class="story-index">02 · KINDRED EV 911</div>
-          <div>
-            <h2 class="story-title">Design intent translated directly into physical trim.</h2>
-            <p class="story-copy">After establishing the interior aesthetic direction and gaining executive approval, I personally developed the soft-trim patterns across the prototype vehicle: seating, side and door panels, armrests, dashboard trim, carpet, and headliner. Kindred’s compressed development timeline required every physical iteration to resolve something specific—pattern geometry, foam-to-trim relationship, material tension, retention, seam alignment, or A-surface quality—so each build materially advanced the product.</p>
-          </div>
+      <section class="section">
+        <div class="section-label">02 · KINDRED EV 911</div>
+        <div class="two-col">
+          <h2>I set the direction, then built it by hand.</h2>
+          <div class="body-copy">Once the interior design was approved, I patterned and trimmed the prototype myself: seats, door and side panels, armrests, dashboard, carpet and headliner. There was little time for rework, so I planned each round of development to solve specific fit and finish problems, bringing the trim a step closer to the final standard.</div>
         </div>
-
-        <div class="full">
-          <img src="sg-911-interior.jpg" alt="Kindred EV 911 prototype interior">
-        </div>
-
-        <div class="duo asym">
-          <figure class="frame crop-43">
+        <div class="image-full"><img src="sg-911-interior.jpg" alt="Kindred EV 911 prototype interior"></div>
+        <div class="caption">The EV 911 prototype interior, patterned and trimmed in-house.</div>
+        <div class="image-pair tall">
+          <figure>
             <img src="sg-911-seat-dev.jpg" alt="Kindred EV 911 seat trim development">
-            <figcaption class="caption">Prototype pattern and fit development translated approved aesthetic intent into physical seat trim.</figcaption>
+            <figcaption>Pattern and fit development, turning the approved design into real seat trim.</figcaption>
           </figure>
-          <figure class="frame crop-45">
+          <figure>
             <img src="sg-911-seat-final.jpg" alt="Kindred EV 911 finished prototype seat">
           </figure>
         </div>
-
-        <div class="statement">
-          <div class="statement-label">STRETCH · STITCH COUNT · ALIGNMENT</div>
-          <div class="statement-text">Simple surfaces leave very little room to hide variation.</div>
-        </div>
-
-        <div class="duo reverse">
-          <figure class="frame crop-43">
+        <div class="image-pair tall">
+          <figure>
             <img src="sg-911-armrest-seam.jpg" alt="Kindred EV 911 armrest hand-sewn inner seam">
-            <figcaption class="caption"><strong>Armrest development.</strong> Material stretch had to be built into the pattern while preserving the geometry required for a precise inside hand-sewn seam. Patterning, sewing, stitch count, and installation all had to resolve together for the seam to align evenly.</figcaption>
+            <figcaption><strong>Simple surfaces leave nowhere to hide.</strong> The armrest pattern had to allow for material stretch while holding the shape needed for a precise hand-sewn inside seam. Patterning, sewing, stitch count and installation all had to come together for the seam to run true.</figcaption>
           </figure>
-          <figure class="frame crop-45">
+          <figure>
             <img src="sg-911-armrest-final.jpg" alt="Completed Kindred EV 911 armrest trim">
           </figure>
         </div>
-
-        <div class="breath"></div>
-
-        <div class="rail">
-          <figure class="rail-main">
-            <img src="sg-911-door-final.jpg" alt="Finished Kindred EV 911 door panel">
-          </figure>
-          <div class="rail-stack">
-            <figure>
-              <img src="sg-911-stitch-dev.jpg" alt="Kindred EV 911 stitch and surface development">
-            </figure>
-            <figure>
-              <img src="sg-911-door-dev.jpg" alt="Kindred EV 911 door panel development">
-            </figure>
-          </div>
+        <div class="image-full"><img src="sg-911-door-final.jpg" alt="Finished Kindred EV 911 door panel"></div>
+        <div class="image-pair tall">
+          <figure><img src="sg-911-stitch-dev.jpg" alt="Kindred EV 911 stitch and surface development"></figure>
+          <figure><img src="sg-911-door-dev.jpg" alt="Kindred EV 911 door panel development"></figure>
         </div>
-        <p class="caption"><strong>Texture through process.</strong> The door panels use layered construction and lamination to create depth without relying on overt decoration—the subtle result is driven by how the materials are built up and resolved.</p>
-
-        <div class="duo asym">
-          <figure class="frame crop-43">
-            <img src="sg-911-dash.jpg" alt="Kindred EV 911 dashboard trim detail">
-            <figcaption class="caption">Trim development continued across highly visible interfaces where seam placement and surface quality directly affect perceived design quality.</figcaption>
-          </figure>
-          <div></div>
+        <p class="caption grid-caption"><strong>Texture through process.</strong> The door panels use a layered, laminated construction I brought from my own shop. It looks simple until someone tries to copy it.</p>
+        <div class="image-full"><img src="sg-911-dash.jpg" alt="Kindred EV 911 dashboard trim detail"></div>
+        <div class="caption">Trim work carried through to the most visible areas of the cabin, where seam placement and surface quality shape how the whole design is judged.</div>
+        <div class="image-pair tall">
+          <figure><img src="sg-911-carpet-start.jpg" alt="Kindred EV 911 interior before carpet integration"></figure>
+          <figure><img src="sg-911-carpet-final.jpg" alt="Kindred EV 911 installed carpet and interior trim"></figure>
         </div>
-
-        <div class="statement">
-          <div class="statement-label">FULL-VEHICLE INTEGRATION</div>
-          <div class="statement-text">Soft goods were developed as an interior system, not as isolated trimmed parts.</div>
-        </div>
-
-        <div class="duo">
-          <figure class="frame crop-43">
-            <img src="sg-911-carpet-start.jpg" alt="Kindred EV 911 interior before carpet integration">
-          </figure>
-          <figure class="frame crop-43">
-            <img src="sg-911-carpet-final.jpg" alt="Kindred EV 911 installed carpet and interior trim">
-          </figure>
-        </div>
+        <p class="caption grid-caption">Carpet, panels and seating were developed together as one interior system.</p>
       </section>
 
-      <section class="story">
-        <div class="story-head">
-          <div class="story-index">03 · HARLEY-DAVIDSON STREET GLIDE</div>
-          <div>
-            <h2 class="story-title">Complex geometry turned into a controlled material surface.</h2>
-            <p class="story-copy">The front fairing and console were hard motorcycle components never intended to be upholstered. I developed every trim pattern from scratch, breaking the fairing into multiple pieces that had to align precisely across compound geometry. The seat used my production architecture as a base, then added more technical pleating and detailing to carry the same material language through the motorcycle.</p>
-          </div>
+      <section class="section">
+        <div class="section-label">03 · HARLEY-DAVIDSON STREET GLIDE</div>
+        <div class="two-col">
+          <h2>Upholstering what was never meant to be upholstered.</h2>
+          <div class="body-copy">The front fairing and console were hard parts, never designed for upholstery. I developed every pattern from scratch, splitting the fairing into multiple pieces that had to line up precisely across compound curves. The seat started from my production design, with more technical pleating and detail to carry the same look across the whole bike.</div>
         </div>
-
-        <div class="duo asym">
-          <figure class="frame crop-45">
+        <div class="image-pair tall">
+          <figure>
             <img src="sg-bike-set.jpg" alt="Custom brown leather Street Glide fairing, console and seat set">
           </figure>
-          <figure class="frame crop-43">
+          <figure>
             <img src="sg-bike-fairing-dev.jpg" alt="Street Glide fairing multi-piece trim development">
-            <figcaption class="caption"><strong>Multi-piece alignment.</strong> Seam placement and pattern geometry had to resolve across a large compound surface with no original trim architecture.</figcaption>
+            <figcaption><strong>Multi-piece alignment.</strong> Seam placement and pattern shape had to work across a large compound surface with no existing trim layout.</figcaption>
           </figure>
         </div>
-
-        <div class="duo reverse">
-          <figure class="frame crop-43">
-            <img src="sg-bike-fairing-detail.jpg" alt="Brown leather motorcycle fairing seam and edge detail">
-          </figure>
-          <figure class="frame crop-45">
-            <img src="sg-bike-fairing-final.jpg" alt="Finished upholstered Harley-Davidson fairing">
-            <figcaption class="caption">The upholstered fairing became a signature capability that distinguished Custom Stitching’s work within the custom motorcycle market.</figcaption>
-          </figure>
+        <div class="image-trio">
+          <figure><img src="sg-bike-fairing-detail.jpg" alt="Brown leather motorcycle fairing seam and edge detail"></figure>
+          <figure><img src="sg-bike-fairing-final.jpg" alt="Finished upholstered Harley-Davidson fairing"></figure>
+          <figure><img src="sg-bike-seat.jpg" alt="Finished brown leather motorcycle seat installed on Harley-Davidson"></figure>
         </div>
-
-        <div class="full">
-          <img src="sg-bike-seat.jpg" alt="Finished brown leather motorcycle seat installed on Harley-Davidson">
-        </div>
+        <p class="caption grid-caption">The upholstered fairing became a Custom Stitching signature and set our work apart in the custom motorcycle market.</p>
       </section>
-    </main>
-  </div>
 
-  <section class="process-band">
-    <div class="shell">
-      <div class="process-head">
-        <div class="story-index">TECHNICAL INTERLUDE</div>
-        <div>
-          <h2 class="process-title">Precision as the product.</h2>
-          <p class="process-copy">Pattern, stitch geometry, sewing, and final assembly were all developed and executed by me. The visual impact depended on maintaining accuracy through every stage of construction.</p>
+      <section class="section">
+        <div class="section-label">04 · BY HAND</div>
+        <div class="two-col">
+          <h2>The precision is the product.</h2>
+          <div class="body-copy">Every stitch lands in a perforation of the Alcantara. Getting there takes a pattern built around the perforation grid and sewing that never drifts off line.</div>
         </div>
-      </div>
-      <div class="process-grid">
-        <img src="sg-process-1.jpg" alt="Custom stitch pattern development">
-        <img src="sg-process-2.jpg" alt="Completed sewn motorcycle seat panels">
-        <img src="sg-process-3.jpg" alt="Stephen Kurzman assembling a custom seat">
-        <img src="sg-process-4.jpg" alt="Finished custom seat with precision stitch pattern">
-      </div>
-    </div>
-  </section>
-
-  <div class="shell">
-    <main>
-      <section class="story">
-        <div class="story-head">
-          <div class="story-index">04 · REPEAT PRODUCTION</div>
-          <div>
-            <h2 class="story-title">Turning craft knowledge into a repeatable system.</h2>
-            <p class="story-copy">As demand grew for the Custom Stitching aesthetic, the challenge shifted from one-off execution to repeatable output without losing the visible quality that defined the product. I retained a familiar OEM Harley-Davidson seat architecture, developed standardized and material-specific patterns, and structured the manufacturing process around controlled operations rather than individual consultation.</p>
-          </div>
+        <div class="image-quad">
+          <figure><img src="sg-process-1.jpg" alt="Custom stitch pattern development"></figure>
+          <figure><img src="sg-process-2.jpg" alt="Completed sewn motorcycle seat panels"></figure>
+          <figure><img src="sg-process-3.jpg" alt="Stephen Kurzman assembling a custom seat"></figure>
+          <figure><img src="sg-process-4.jpg" alt="Finished custom seat with precision stitch pattern"></figure>
         </div>
+        <p class="caption grid-caption">Left to right: stitch layout on the pattern, sewn panels, final assembly, and a finished seat that shows what that level of accuracy looks like.</p>
+      </section>
 
-        <div class="production-lead">
-          <img src="sg-prod-hide.jpg" alt="Leather hide layout for repeat-production motorcycle seats">
-          <p class="production-note">Patterns, material utilization, cutting, sewing, teardown, build-up, and final quality were treated as one connected manufacturing system. I separated work into teardown/build and cut/sew functions, assigned tasks by technical difficulty, trained each role directly, and then developed experienced team members who could train newer technicians.</p>
+      <section class="section">
+        <div class="section-label">05 · REPEAT PRODUCTION</div>
+        <div class="two-col">
+          <h2>Scaling the craft without losing it.</h2>
+          <div class="body-copy">As demand for the Custom Stitching look grew, the job became producing hundreds of seats without losing the quality people were paying for. I kept a familiar OEM Harley-Davidson seat base, developed standard and material-specific patterns, and treated patterns, material yield, cutting, sewing, build-up and final quality as one connected system.</div>
         </div>
-
-        <div class="stats">
-          <div class="stat">
-            <div class="stat-value">350–400</div>
-            <div class="stat-copy">Seats annually for consecutive years as the repeat-production program matured.</div>
-          </div>
-          <div class="stat">
-            <div class="stat-value">Staged</div>
-            <div class="stat-copy">Production separated into trainable operations rather than relying on one craftsperson to complete every seat.</div>
-          </div>
-          <div class="stat">
-            <div class="stat-value">Nationwide</div>
-            <div class="stat-copy">Wholesale distribution expanded the product beyond one-off local custom work.</div>
-          </div>
+        <div class="decisions">
+          <div class="decision"><h3>350–400 Seats a Year</h3><p>Sustained over consecutive years as the program matured.</p></div>
+          <div class="decision"><h3>Staged Production</h3><p>I split the work into teardown/build and cut/sew roles and assigned tasks by difficulty, so no single craftsperson had to build every seat.</p></div>
+          <div class="decision"><h3>A Team That Trains Itself</h3><p>I trained each role directly, then developed experienced team members who could train the newer technicians.</p></div>
+          <div class="decision"><h3>Nationwide Wholesale</h3><p>Wholesale accounts took the product well beyond local custom work.</p></div>
         </div>
-
-        <div class="mosaic">
+        <div class="image-quad">
+          <figure><img src="sg-prod-hide.jpg" alt="Leather hide layout for repeat-production motorcycle seats"></figure>
           <figure><img src="sg-prod-workstation.jpg" alt="Repeat-production motorcycle seat workstation"></figure>
           <figure><img src="sg-prod-sewing.jpg" alt="Repeat-production sewing operation"></figure>
           <figure><img src="sg-prod-finished.jpg" alt="Finished Custom Stitching production seat"></figure>
-          <figure><img src="sg-prod-detail.jpg" alt="Signature parallel stitch spacing detail"></figure>
-          <figure class="tall"><img src="sg-prod-batch.jpg" alt="Multiple Custom Stitching seats in production"></figure>
         </div>
-        <p class="caption"><strong>Consistency at the detail level.</strong> Parallel stitch spacing became part of the product’s visual identity and demanded disciplined execution across the production team.</p>
+        <div class="image-pair tall">
+          <figure><img src="sg-prod-detail.jpg" alt="Signature parallel stitch spacing detail"></figure>
+          <figure><img src="sg-prod-batch.jpg" alt="Multiple Custom Stitching seats in production"></figure>
+        </div>
+        <p class="caption grid-caption"><strong>Consistency in the details.</strong> The parallel stitch spacing became part of the product's identity, and the whole team had to hold it seat after seat.</p>
       </section>
 
-      <section class="philosophy">
-        <div class="philosophy-label">TECHNICAL APPROACH</div>
-        <div class="philosophy-text">Start with the material limitations. Understand the foam and substrate. Control how the soft material moves. Define retention and construction. Then solve for manufacturability, quality, cost, and timing.</div>
+      <section class="section">
+        <div class="section-label">06 · TECHNICAL APPROACH</div>
+        <div class="result">Start with the material and its limits. Understand the foam and substrate. Control how the material moves. Lock in retention and construction. Then solve for manufacturability, quality, cost and timing.</div>
+      </section>
+
+      <section class="section">
+        <div class="section-label">WHY IT MATTERS</div>
+        <div class="two-col">
+          <h2>The foundation for everything since.</h2>
+          <div class="body-copy">This hands-on work is the base my whole career is built on. When I lead a program, review a supplier's first articles or sit down with an engineer, I'm drawing on years of patterning, sewing and installing trim myself.</div>
+        </div>
       </section>
 
       <div class="next">
