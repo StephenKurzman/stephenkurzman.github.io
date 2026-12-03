@@ -54,8 +54,12 @@
     .result { max-width: 900px; font-size: clamp(24px, 3vw, 38px); line-height: 1.45; letter-spacing: -.015em; }
 
     .next { padding: 64px 0 76px; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 30px; font-size: 12px; letter-spacing: .12em; }
+    footer { padding: 44px 0; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 20px; font-size: 13px; color: #555; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a:hover { opacity: .55; }
 
     @media (max-width: 800px) {
+      footer { flex-direction: column; }
       header { align-items: flex-start; gap: 24px; }
       nav { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
       .project-head { padding-top: 52px; }
@@ -89,6 +93,8 @@
         <a href="index.html#expertise">EXPERTISE</a>
         <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
+        <a href="index.html#contact">CONTACT</a>
+        <a href="Stephen-Kurzman-Resume.pdf" target="_blank" rel="noopener">RESUME</a>
       </nav>
     </header>
     <main>
@@ -258,6 +264,7 @@
         <a href="index.html">HOME →</a>
       </div>
     </main>
+    <footer><div>Stephen Kurzman · San Francisco Bay Area</div><div class="footer-links"><a href="mailto:SteveKurzman@hotmail.com">SteveKurzman@hotmail.com</a><a href="https://www.linkedin.com/in/stephenkurzman" target="_blank" rel="noopener">LinkedIn</a></div></footer>
   </div>
 </body>
 </html>
