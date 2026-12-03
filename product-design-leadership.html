@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kindred EV911 Product & Design Leadership | Stephen Kurzman</title>
-  <meta name="description" content="EV911 product-definition and design-leadership case study spanning product charter, CMF, surface development, engineering communication, BOM, sourcing, cost, and physical validation.">
+  <title>Kindred EV 911 Product &amp; Design Leadership | Stephen Kurzman</title>
+  <meta name="description" content="How Stephen Kurzman defined the Kindred EV 911 interior and wrote Kindred's first Product Charter, Material, Paint and Soft Material Specifications, and full-vehicle Design BOM.">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -21,169 +21,64 @@
     .project-head { padding: 70px 0 48px; }
     .back { display: inline-block; margin-bottom: 42px; font-size: 11px; letter-spacing: .14em; color: #555; }
     .kicker { font-size: 12px; letter-spacing: .16em; margin-bottom: 18px; }
-    h1 { max-width: 1080px; font-size: clamp(42px, 6vw, 76px); line-height: 1.03; font-weight: 600; letter-spacing: -.035em; margin-bottom: 28px; }
-    .intro { max-width: 940px; color: #444; font-size: clamp(19px, 2vw, 26px); line-height: 1.5; }
+    h1 { max-width: 980px; font-size: clamp(42px, 6vw, 76px); line-height: 1.03; font-weight: 600; letter-spacing: -.035em; margin-bottom: 28px; }
+    .intro { max-width: 830px; color: #444; font-size: clamp(19px, 2vw, 26px); line-height: 1.5; }
 
-    .hero { margin-bottom: 56px; aspect-ratio: 16/9; overflow: hidden; background: #eee; }
-    .hero img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-image { margin-bottom: 74px; aspect-ratio: 16/9; overflow: hidden; background: #eee; }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; }
 
-    .meta-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; padding: 28px 0 68px; border-top: 1px solid #ddd; }
+    .meta-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; padding: 28px 0 70px; border-top: 1px solid #ddd; }
     .meta-label { font-size: 10px; letter-spacing: .14em; color: #777; margin-bottom: 7px; }
     .meta-value { font-size: 15px; line-height: 1.5; }
 
-    .section { padding: 72px 0; border-top: 1px solid #ddd; }
+    .section { padding: 76px 0; border-top: 1px solid #ddd; }
     .section-label { font-size: 11px; letter-spacing: .16em; margin-bottom: 30px; }
-    .two-col { display: grid; grid-template-columns: .9fr 1.55fr; gap: 76px; align-items: start; }
+    .two-col { display: grid; grid-template-columns: .9fr 1.6fr; gap: 80px; align-items: start; }
     .section h2 { font-size: clamp(30px, 3.2vw, 48px); line-height: 1.08; letter-spacing: -.025em; font-weight: 600; }
-    .body-copy { max-width: 800px; color: #444; font-size: 16px; line-height: 1.72; }
-    .body-copy p + p { margin-top: 17px; }
+    .body-copy { max-width: 760px; color: #444; font-size: 17px; line-height: 1.75; }
 
-    .image-full { margin-top: 48px; }
-    .image-full img { max-height: 900px; object-fit: contain; background: #f5f4f1; }
-    .caption { margin-top: 12px; max-width: 900px; color: #666; font-size: 12px; line-height: 1.55; }
+    .image-full { margin: 54px 0 18px; }
+    .image-full img { max-height: 780px; object-fit: cover; }
+    .caption { font-size: 12px; line-height: 1.55; color: #666; max-width: 820px; }
 
-    .image-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 48px; }
+    .image-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 54px; }
     .image-pair figure { min-width: 0; }
-    .image-pair img { aspect-ratio: 4/3; height: 100%; object-fit: cover; background: #f4f4f2; }
-    .image-pair .contain { object-fit: contain; }
-    figure figcaption { margin-top: 11px; font-size: 12px; color: #666; line-height: 1.55; }
+    .image-pair img { aspect-ratio: 4/3; height: 100%; object-fit: cover; }
+    figure figcaption { margin-top: 12px; font-size: 12px; color: #666; line-height: 1.55; }
 
-    .image-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 34px; }
-    .image-trio img { aspect-ratio: 4/3; height: 100%; object-fit: cover; }
-    .image-trio figcaption { margin-top: 10px; }
+    .decisions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 44px; border-top: 1px solid #ddd; }
+    .decision { padding: 28px 0; border-bottom: 1px solid #ddd; }
+    .decision h3 { font-size: 18px; margin-bottom: 10px; }
+    .decision p { color: #555; font-size: 15px; line-height: 1.65; }
 
-    .parallel { margin-top: 44px; display: grid; grid-template-columns: 1fr 90px 1fr; align-items: stretch; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .parallel-card { padding: 28px 24px 30px; }
-    .parallel-card .small { font-size: 10px; letter-spacing: .14em; color: #777; margin-bottom: 10px; }
-    .parallel-card h3 { font-size: 21px; margin-bottom: 10px; }
-    .parallel-card p { color: #555; font-size: 14px; line-height: 1.65; }
-    .parallel-mid { display: flex; align-items: center; justify-content: center; border-left: 1px solid #ddd; border-right: 1px solid #ddd; font-size: 24px; color: #999; }
+    .result { max-width: 900px; font-size: clamp(24px, 3vw, 38px); line-height: 1.45; letter-spacing: -.015em; }
 
-    .timeline { margin-top: 26px; background: #f5f4f1; padding: 26px 30px; display: grid; grid-template-columns: 160px 1fr 160px; align-items: center; gap: 18px; }
-    .timeline strong { font-size: 20px; }
-    .timeline span { color: #666; font-size: 13px; line-height: 1.5; }
-    .timeline-line { height: 2px; background: #aaa; position: relative; }
-    .timeline-line:before, .timeline-line:after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #111; position: absolute; top: -3px; }
-    .timeline-line:before { left: 0; }
-    .timeline-line:after { right: 0; }
+    .next { padding: 64px 0 76px; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 30px; font-size: 12px; letter-spacing: .12em; }
 
-    .charter-system { margin-top: 32px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ddd; border-left: 1px solid #ddd; }
-    .charter-step { padding: 24px 22px 26px; min-height: 158px; border-right: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .charter-step .num { color: #777; font-size: 10px; letter-spacing: .14em; margin-bottom: 9px; }
-    .charter-step h3 { font-size: 17px; margin-bottom: 8px; }
-    .charter-step p { color: #555; font-size: 13px; line-height: 1.58; }
-
-    .cmf-lead { margin-top: 46px; font-size: clamp(22px, 2.5vw, 32px); line-height: 1.42; max-width: 980px; letter-spacing: -.015em; }
-    .cmf-grid { margin-top: 42px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
-    .cmf-card img { aspect-ratio: 4/3; object-fit: cover; }
-    .cmf-title { margin-top: 12px; font-size: 17px; font-weight: 700; }
-    .cmf-copy { margin-top: 5px; color: #666; font-size: 13px; line-height: 1.55; }
-
-    .cmf-system-band { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .cmf-system-item { padding: 24px 22px 26px; border-right: 1px solid #ddd; }
-    .cmf-system-item:last-child { border-right: 0; }
-    .cmf-system-item strong { display: block; font-size: 26px; letter-spacing: -.025em; margin-bottom: 5px; }
-    .cmf-system-item span { color: #666; font-size: 12px; line-height: 1.45; }
-
-    .cmf-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 46px; }
-    .cmf-board { background: #f5f4f1; padding: 10px; display: block; }
-    .cmf-board img { width: 100%; height: auto; max-height: none; object-fit: contain; aspect-ratio: auto; }
-    .cmf-pair figcaption { font-size: 13px; line-height: 1.55; }
-    .cmf-pair figcaption strong { color: #111; font-size: 17px; }
-
-    .cmf-combination { margin-top: 38px; display: grid; grid-template-columns: 1fr 70px 1fr 70px 1.35fr; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; align-items: stretch; }
-    .cmf-combination-left, .cmf-combination-right, .cmf-combination-result { padding: 25px 22px 27px; display: flex; flex-direction: column; justify-content: center; }
-    .cmf-combination-mid, .cmf-combination-arrow { display: flex; align-items: center; justify-content: center; border-left: 1px solid #ddd; border-right: 1px solid #ddd; color: #888; font-size: 24px; }
-    .cmf-mini-label { font-size: 10px; letter-spacing: .13em; color: #777; margin-bottom: 7px; }
-    .cmf-combination strong { font-size: 16px; line-height: 1.4; }
-
-    .palette-feature { margin-top: 52px; }
-    .palette-head { display: grid; grid-template-columns: 1fr 1fr; gap: 54px; align-items: end; margin-bottom: 20px; }
-    .palette-head h3 { font-size: 24px; line-height: 1.28; letter-spacing: -.015em; font-weight: 600; }
-    .palette-head p { color: #555; font-size: 14px; line-height: 1.65; }
-    .palette-feature img { width: 100%; height: auto; object-fit: contain; aspect-ratio: auto; background: #f5f4f1; }
-    .palette-board-wide { margin-top: 24px; }
-    .palette-board-wide img { width: 100%; height: auto; display: block; }
-    .palette-board-wide figcaption { margin-top: 11px; font-size: 12px; color: #666; line-height: 1.55; }
-    .palette-board-wide figcaption strong { color: #111; }
-    .palette-samples { margin-top: 34px; }
-
-    .cmf-note { margin-top: 36px; padding: 28px 30px; background: #f5f4f1; max-width: 980px; }
-    .cmf-note strong { display: block; font-size: 17px; margin-bottom: 9px; }
-    .cmf-note p { color: #555; font-size: 14px; line-height: 1.65; }
-
-    .development-chain { margin-top: 44px; display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid #ddd; border-left: 1px solid #ddd; }
-    .dev-step { min-height: 125px; padding: 22px 18px; border-right: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .dev-step .small { font-size: 10px; color: #777; letter-spacing: .12em; margin-bottom: 8px; }
-    .dev-step strong { font-size: 16px; display: block; margin-bottom: 7px; }
-    .dev-step p { color: #666; font-size: 12px; line-height: 1.5; }
-
-    .render-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 42px; }
-    .render-card { background: #f5f4f1; padding: 20px; }
-    .render-card img { aspect-ratio: 4/3; object-fit: contain; background: #fff; }
-    .render-card h3 { margin-top: 13px; font-size: 17px; }
-    .render-card p { margin-top: 5px; color: #666; font-size: 12px; line-height: 1.5; }
-
-    .feedback-loop { margin-top: 46px; display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid #ddd; border-left: 1px solid #ddd; }
-    .loop-step { min-height: 145px; padding: 22px 18px; border-right: 1px solid #ddd; border-bottom: 1px solid #ddd; background: #fff; }
-    .loop-step:nth-child(odd) { background: #f7f6f3; }
-    .loop-step .small { font-size: 10px; color: #777; letter-spacing: .12em; margin-bottom: 8px; }
-    .loop-step strong { font-size: 15px; display: block; margin-bottom: 8px; }
-    .loop-step p { color: #666; font-size: 12px; line-height: 1.5; }
-
-    .technical-example { margin-top: 48px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 38px; align-items: start; }
-    .technical-example img { background: #f5f4f1; }
-    .technical-copy { border-top: 1px solid #ddd; padding-top: 22px; }
-    .technical-copy h3 { font-size: 22px; margin-bottom: 14px; }
-    .technical-copy p { color: #555; font-size: 14px; line-height: 1.68; }
-    .technical-copy p + p { margin-top: 14px; }
-
-    .translation { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #ddd; border-left: 1px solid #ddd; }
-    .trans-head { padding: 12px 16px; font-size: 10px; letter-spacing: .13em; color: #777; background: #f7f6f3; border-right: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .trans-cell { padding: 14px 16px; min-height: 70px; border-right: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .trans-cell strong { display: block; font-size: 13px; margin-bottom: 4px; }
-    .trans-cell span { color: #666; font-size: 11px; line-height: 1.45; }
-
-    .bom-flow { margin-top: 46px; display: grid; grid-template-columns: 1fr 1fr 1fr 80px 1.15fr 80px 1.15fr; align-items: stretch; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-    .bom-card { padding: 26px 20px; min-height: 180px; }
-    .bom-card + .bom-card { border-left: 1px solid #ddd; }
-    .bom-card .small { font-size: 10px; color: #777; letter-spacing: .13em; margin-bottom: 9px; }
-    .bom-card h3 { font-size: 17px; margin-bottom: 9px; }
-    .bom-card p { color: #666; font-size: 12px; line-height: 1.55; }
-    .arrow { display: flex; align-items: center; justify-content: center; color: #888; font-size: 25px; border-left: 1px solid #ddd; border-right: 1px solid #ddd; }
-
-    .outcome { max-width: 980px; font-size: clamp(24px, 3vw, 38px); line-height: 1.43; letter-spacing: -.015em; }
-    .closing { margin-top: 28px; max-width: 900px; color: #555; font-size: 17px; line-height: 1.72; }
-
-    .next { padding: 62px 0 76px; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 30px; font-size: 12px; letter-spacing: .12em; }
-
-    @media (max-width: 950px) {
-      .two-col, .technical-example { grid-template-columns: 1fr; gap: 24px; }
-      .charter-system, .development-chain { grid-template-columns: 1fr 1fr; }
-      .feedback-loop { grid-template-columns: repeat(2, 1fr); }
-      .bom-flow { grid-template-columns: 1fr; }
-      .arrow { min-height: 52px; border: 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-      .bom-card + .bom-card { border-left: 0; border-top: 1px solid #ddd; }
-    }
     @media (max-width: 800px) {
       header { align-items: flex-start; gap: 24px; }
       nav { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
-      .meta-grid, .cmf-grid, .image-pair, .render-grid, .cmf-pair, .palette-head { grid-template-columns: 1fr; }
-      .parallel { grid-template-columns: 1fr; }
-      .cmf-system-band { grid-template-columns: 1fr 1fr; }
-      .cmf-system-item:nth-child(2) { border-right: 0; }
-      .cmf-system-item:nth-child(-n+2) { border-bottom: 1px solid #ddd; }
-      .cmf-combination { grid-template-columns: 1fr; }
-      .cmf-combination-mid, .cmf-combination-arrow { min-height: 48px; border-left: 0; border-right: 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-      .parallel-mid { min-height: 50px; border-left: 0; border-right: 0; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
-      .timeline { grid-template-columns: 1fr; }
-      .image-trio { grid-template-columns: 1fr; }
+      .project-head { padding-top: 52px; }
+      .meta-grid { grid-template-columns: repeat(2, 1fr); }
+      .two-col { grid-template-columns: 1fr; gap: 24px; }
+      .image-pair, .decisions { grid-template-columns: 1fr; }
     }
-    @media (max-width: 560px) {
-      .charter-system, .development-chain, .feedback-loop, .translation, .cmf-system-band { grid-template-columns: 1fr; }
-      .cmf-system-item { border-right: 0; border-bottom: 1px solid #ddd; }
+
+    /* Portrait and document photo rows (same spacing and captions as the Bus page) */
+    .image-pair.tall img { aspect-ratio: 3/4; height: auto; }
+    .image-pair.fit img { aspect-ratio: auto; height: auto; }
+    .image-trio, .image-quad { display: grid; gap: 28px; margin-top: 54px; }
+    .image-trio { grid-template-columns: repeat(3, 1fr); }
+    .image-quad { grid-template-columns: repeat(4, 1fr); }
+    .image-trio figure, .image-quad figure { min-width: 0; }
+    .image-trio img, .image-quad img { aspect-ratio: 3/4; height: auto; object-fit: cover; }
+    .grid-caption { margin-top: 14px; }
+    .decisions.wide { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 800px) {
+      .image-trio, .image-quad { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     }
   </style>
+
 </head>
 <body>
   <div class="container">
@@ -192,239 +87,169 @@
       <nav>
         <a href="index.html#work">WORK</a>
         <a href="index.html#expertise">EXPERTISE</a>
+        <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
       </nav>
     </header>
-
     <main>
       <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
         <div class="kicker">KINDRED MOTORWORKS · PRODUCT &amp; DESIGN LEADERSHIP</div>
-        <h1>Building the Product and the System Around It</h1>
-        <p class="intro">The EV911 moved from a loosely defined concept toward an executable product on a compressed timeline. My role was to define the interior, establish the product-development framework, direct CMF and physical design, manage the Design–Engineering feedback loop, and connect those decisions to BOM, sourcing, cost, and manufacturing.</p>
+        <h1>EV 911 Product &amp; Design Leadership</h1>
+        <p class="intro">Defining a new vehicle while building the documents and processes Kindred needed to develop it.</p>
       </section>
 
-      <div class="hero"><img src="ev911-hero.jpg" alt="Kindred EV911 interior development"></div>
+      <div class="hero-image"><img src="ev911-hero.jpg" alt="Kindred EV 911 interior development"></div>
 
       <section class="meta-grid">
-        <div><div class="meta-label">ROLE</div><div class="meta-value">Design Manager</div></div>
-        <div><div class="meta-label">PROGRAM</div><div class="meta-value">Kindred EV911</div></div>
-        <div><div class="meta-label">EARLY MILESTONE</div><div class="meta-value">Rev 001 Product Charter released in under four months</div></div>
-        <div><div class="meta-label">SCOPE</div><div class="meta-value">Product definition · CMF · surfaces · BOM · cost · cross-functional execution</div></div>
+        <div><div class="meta-label">ROLE</div><div class="meta-value">Design Manager (first program in the role)</div></div>
+        <div><div class="meta-label">MILESTONE</div><div class="meta-value">Rev 001 Product Charter in under four months</div></div>
+        <div><div class="meta-label">SCOPE</div><div class="meta-value">Interior design, full-vehicle CMF, Design BOM</div></div>
+        <div><div class="meta-label">FOCUS</div><div class="meta-value">Product Definition · CMF · Surfaces · BOM · Cost</div></div>
       </section>
 
       <section class="section">
-        <div class="section-label">01 · FROM LOOSE CONCEPT TO DEFINED PRODUCT</div>
+        <div class="section-label">01 · PRODUCT DEFINITION</div>
         <div class="two-col">
-          <h2>Define the vehicle while building the system used to develop it.</h2>
-          <div class="body-copy">
-            <p>When I entered Design, the EV911 concept had only a small number of established anchors: a narrow-body 911 SC G-Series platform, Fuchs-style wheels, and a broad intent to modernize the car without losing its identity.</p>
-            <p>The schedule did not allow product definition to happen sequentially. I had to mature the interior while simultaneously creating the documentation structure used to define it. I authored the Product Charter structure, formatting, and content; developed the interior feature specifications in parallel; and released Rev 001 in late March—less than four months after starting the work.</p>
-          </div>
+          <h2>Define the car. Build the system to do it.</h2>
+          <div class="body-copy">When I stepped into the role, the EV 911 had only a few fixed points: a narrow-body 911 SC G-Series platform, Fuchs-style wheels, and the intent to modernize the car without losing its identity. Kindred also had no formal way to hand design intent to Engineering. I set the interior design direction, took it through executive approvals, and wrote Kindred's first Product Charter at the same time. Rev 001 was released in late March, less than four months after I started.</div>
         </div>
-
-        <div class="parallel">
-          <div class="parallel-card">
-            <div class="small">PARALLEL WORKSTREAM 01</div>
-            <h3>Define the Interior</h3>
-            <p>Features · customer-facing functionality · surfaces · material direction · component intent · physical prototypes.</p>
-          </div>
-          <div class="parallel-mid">+</div>
-          <div class="parallel-card">
-            <div class="small">PARALLEL WORKSTREAM 02</div>
-            <h3>Build the Product-Definition System</h3>
-            <p>Expectations · feature specifications · maturity · requirements · acceptance logic · revision control · Design-to-Engineering handoff.</p>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <div><strong>January</strong><br><span>Charter + interior definition begin</span></div>
-          <div class="timeline-line"></div>
-          <div><strong>Late March</strong><br><span>Rev 001 released</span></div>
-        </div>
-
-        <div class="image-full"><img src="ev911-charter-overview.jpg" alt="Sanitized EV911 Master Design Charter overview"></div>
-        <div class="caption">The Charter became a living, controlled product definition rather than a static presentation. As development exposed new questions, requirements could be clarified, revised, and carried back into the active Engineering work.</div>
-
-        <div class="charter-system">
-          <div class="charter-step"><div class="num">01 · EXPECTATIONS</div><h3>Set the product frame</h3><p>Brand · Customer · Design · Performance expectations define what the vehicle should be.</p></div>
-          <div class="charter-step"><div class="num">02 · FEATURES</div><h3>Break it into systems</h3><p>Interior, exterior and controls features translate the vehicle-level direction into actionable scope.</p></div>
-          <div class="charter-step"><div class="num">03 · REQUIREMENTS</div><h3>Clarify the intent</h3><p>Material, fit, function, aesthetics, flexibility, interfaces and special considerations are made explicit.</p></div>
-          <div class="charter-step"><div class="num">04 · CONTROL</div><h3>Keep the definition current</h3><p>New information is incorporated through controlled revisions and tied back to the active development task.</p></div>
+        <div class="image-full"><img src="ev911-charter-overview-redacted.jpg" alt="Sanitized EV 911 Master Design Charter cover and contents"></div>
+        <div class="caption">The Product Charter, with the document number and date withheld. It's a living, controlled document: when development raises a new question, the requirement is clarified, revised and carried back into the active Engineering work.</div>
+        <div class="decisions">
+          <div class="decision"><h3>Expectations</h3><p>Brand, Customer, Design and Performance Expectations define what the vehicle should be.</p></div>
+          <div class="decision"><h3>Feature Specifications</h3><p>An individual spec for every feature turns vehicle-level direction into clear, actionable scope.</p></div>
+          <div class="decision"><h3>Requirements</h3><p>Material, fit, function, appearance, interfaces and special considerations, stated explicitly.</p></div>
+          <div class="decision"><h3>Revision Control</h3><p>New information comes in through controlled revisions, tied to the active development task.</p></div>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-label">02 · BUILD A SCALABLE PRODUCT LANGUAGE</div>
+        <div class="section-label">02 · KINDRED FIRSTS</div>
         <div class="two-col">
-          <h2>Build customer choice without creating uncontrolled complexity.</h2>
-          <div class="body-copy">
-            <p>I developed the EV911 exterior and interior CMF strategy as one system. Kindred's operating model favors a limited number of well-resolved options, so the goal was to create meaningful variation while keeping combinations interchangeable enough to support purchasing, production, and scale.</p>
-            <p>The result centered on two complete interior environments—warm <strong>Cork</strong> and cool <strong>Graphite</strong>—paired against an exterior palette that began with eight colors and later expanded to ten. I created the physical storyboards to make those relationships tangible for Design, leadership, operations, and customers.</p>
-          </div>
+          <h2>Six firsts for Kindred.</h2>
+          <div class="body-copy">Much of the EV 911's value is in the documents behind it, which set how Kindred defines a vehicle. I wrote each one from scratch, and all of them are change-controlled in PLM.</div>
         </div>
-
-        <div class="cmf-system-band">
-          <div class="cmf-system-item"><strong>2</strong><span>Interior colorways</span></div>
-          <div class="cmf-system-item"><strong>8 → 10</strong><span>Exterior colors</span></div>
-          <div class="cmf-system-item"><strong>Modular</strong><span>Interior / exterior pairing strategy</span></div>
-          <div class="cmf-system-item"><strong>Physical + Digital</strong><span>Materials, paint samples, renders, and studio communication</span></div>
+        <div class="decisions">
+          <div class="decision"><h3>High Level Product Charter</h3><p>Brand, Customer, Design and Performance Expectations, with a Feature Specification for each feature. It's Design's formal handoff to Engineering.</p></div>
+          <div class="decision"><h3>Material Specification</h3><p>The standard for materials used across the vehicle.</p></div>
+          <div class="decision"><h3>Paint Specification</h3><p>Exterior colors, paint mapping and finish requirements.</p></div>
+          <div class="decision"><h3>Soft Material Specification</h3><p>Interior soft materials, material mapping and foam densities.</p></div>
+          <div class="decision"><h3>EV 911 Design BOM</h3><p>A full-vehicle BOM in PLM, covering off-the-shelf and made-to-spec parts.</p></div>
+          <div class="decision"><h3>OTS Evaluation Process</h3><p>A structured way to test, risk-assess, cost and down-select off-the-shelf parts.</p></div>
         </div>
+      </section>
 
-        <div class="cmf-pair">
+      <section class="section">
+        <div class="section-label">03 · COLOR, MATERIAL &amp; FINISH</div>
+        <div class="two-col">
+          <h2>Real choice, without runaway complexity.</h2>
+          <div class="body-copy">I own the EV 911's full CMF: exterior paint and mapping, interior soft materials, foam densities, metal finishes, and plastic and rubber textures and durometers. Kindred favors a few well-resolved options, so I built interior and exterior as one system. There are two complete interiors, warm Cork and cool Graphite, paired across an exterior palette that grew from eight colors to ten. Customers get real choice with fewer unique build paths.</div>
+        </div>
+        <div class="image-pair">
           <figure>
-            <div class="cmf-board"><img src="ev911-cmf-cork-tight.jpg" alt="EV911 Cork warm interior CMF storyboard"></div>
-            <figcaption><strong>Cork — Warm Interior</strong><br>Warm leather and trim direction presented with the rendered interior as one complete environment.</figcaption>
+            <img src="ev911-cmf-cork-tight.jpg" alt="EV 911 Cork warm interior CMF storyboard">
+            <figcaption><strong>Cork, the warm interior.</strong> Leather and trim direction shown with the rendered cabin as one environment.</figcaption>
           </figure>
           <figure>
-            <div class="cmf-board"><img src="ev911-cmf-graphite-tight.jpg" alt="EV911 Graphite cool interior CMF storyboard"></div>
-            <figcaption><strong>Graphite — Cool Interior</strong><br>A parallel cool-toned environment built from the same vehicle architecture and option strategy.</figcaption>
+            <img src="ev911-cmf-graphite-tight.jpg" alt="EV 911 Graphite cool interior CMF storyboard">
+            <figcaption><strong>Graphite, the cool interior.</strong> The same architecture and options in a cool palette.</figcaption>
           </figure>
         </div>
-
-        <div class="cmf-combination">
-          <div class="cmf-combination-left">
-            <span class="cmf-mini-label">INTERIOR SYSTEM</span>
-            <strong>Cork / Graphite</strong>
-          </div>
-          <div class="cmf-combination-mid">×</div>
-          <div class="cmf-combination-right">
-            <span class="cmf-mini-label">EXTERIOR SYSTEM</span>
-            <strong>Shared color palette</strong>
-          </div>
-          <div class="cmf-combination-arrow">→</div>
-          <div class="cmf-combination-result">
-            <span class="cmf-mini-label">PROGRAM EFFECT</span>
-            <strong>Customer choice with fewer unique build paths</strong>
-          </div>
-        </div>
-
-        <div class="palette-feature">
-          <div class="palette-head">
-            <div>
-              <div class="cmf-mini-label">EXTERIOR COLOR STRATEGY</div>
-              <h3>Evaluate color at the vehicle level, then validate it physically.</h3>
-            </div>
-            <p>The exterior palette was developed as complete vehicle colorways rather than isolated paint chips. Each rendered application could then be checked directly against the corresponding physical paint sample before becoming part of the customer-facing palette.</p>
-          </div>
-
-          <figure class="palette-board-wide">
-            <img src="ev911-exterior-rendered-colors.jpg" alt="All eight EV911 rendered exterior colorways">
-            <figcaption><strong>Rendered palette</strong> — all eight original exterior colorways shown together so hue, value, differentiation, and period reference could be judged on the full vehicle.</figcaption>
+        <div class="image-pair fit">
+          <figure>
+            <img src="ev911-exterior-rendered-colors.jpg" alt="All eight EV 911 rendered exterior colorways">
+            <figcaption>All eight original exterior colors, rendered on the full car so hue, value and period feel could be judged together.</figcaption>
           </figure>
-
-          <figure class="palette-board-wide palette-samples">
-            <img src="ev911-exterior-paint-samples.jpg" alt="All eight EV911 physical exterior paint samples">
-            <figcaption><strong>Physical validation</strong> — the same eight colors represented as sprayed physical samples for real-world evaluation of metallic effect, depth, and finish.</figcaption>
+          <figure>
+            <img src="ev911-exterior-paint-samples.jpg" alt="All eight EV 911 physical exterior paint samples">
+            <figcaption>The same eight colors as sprayed samples, checked for metallic effect, depth and finish before joining the palette.</figcaption>
           </figure>
         </div>
-
-        <div class="cmf-note">
-          <strong>Communication beyond the design team</strong>
-          <p>The same boards are installed in the Design Studio I set up and curate. They function as working product-definition tools for internal reviews and as a clear customer-facing way to understand complete vehicle combinations; the presentation has contributed to multiple sales and pre-orders.</p>
+        <div class="decisions">
+          <div class="decision"><h3>Two Interiors</h3><p>Warm Cork and cool Graphite, each a complete environment.</p></div>
+          <div class="decision"><h3>Eight to Ten Exterior Colors</h3><p>Rendered on the full vehicle, then checked against sprayed samples.</p></div>
+          <div class="decision"><h3>Physical Storyboards</h3><p>Built to make the material and color relationships tangible for Design, leadership and operations.</p></div>
+          <div class="decision"><h3>Design Studio</h3><p>I set up and curate Kindred's Design Studio, where the boards support internal reviews and customer visits. They've contributed to multiple sales and pre-orders.</p></div>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-label">03 · MATURE DESIGN INTENT INTO PHYSICAL PRODUCT</div>
+        <div class="section-label">04 · DESIGN &amp; PROTOTYPING</div>
         <div class="two-col">
-          <h2>Move from visual direction to surfaces, prototypes, revisions, and Engineering-ready intent.</h2>
-          <div class="body-copy">
-            <p>I work with rendering artists to incrementally mature the interior and exterior design, then work directly with our Industrial Designer to develop the interior surfaces. The two of us carry much of the customer-facing interior through surface development, physical prototyping, and revision before handing increasingly mature intent to Engineering for vehicle integration.</p>
-            <p>This division keeps the small Engineering team focused on drivetrain, batteries, thermal management, controls, and vehicle integration while Industrial Design and I continue maturing the customer-facing interior in parallel through surfaces, prototypes, and revision.</p>
+          <h2>Rendered, surfaced, built, revised.</h2>
+          <div class="body-copy">I manage our Industrial Designer and technician. I work with rendering artists to mature the design, then with our Industrial Designer to develop the interior surfaces. Together we take the customer-facing interior through surfacing, in-house prototyping (hand forming, CNC, 3D printing, laser cutting and welding) and revision before handing mature intent to Engineering. That keeps the small Engineering team focused on drivetrain, batteries, thermal, controls and vehicle integration.</div>
+        </div>
+        <div class="decisions">
+          <div class="decision"><h3>Dashboard</h3><p>Proprietary lower dash, CNC trim and feature locations, with an off-the-shelf dash top and a proprietary defroster vent.</p></div>
+          <div class="decision"><h3>Door Panels</h3><p>Panel base, proprietary armrest and grab handle, a door cap with integrated audio, and laser-etched, perforated leather trim.</p></div>
+          <div class="decision"><h3>Center Console</h3><p>A proprietary design with integrated wireless charging and a cast urethane shift boot.</p></div>
+          <div class="decision"><h3>Rear Seat &amp; Soft Trim</h3><p>Modeled rear seat geometry. I also lead soft trim development on the seats, dashboard and door panels.</p></div>
+        </div>
+        <div>
+          <div class="image-pair">
+            <figure><img src="ev911-door-cork.jpg" alt="EV 911 door panel development in Cork"><figcaption>Door panel development in Cork, reflecting the matured interior architecture.</figcaption></figure>
+            <figure><img src="ev911-door-graphite.jpg" alt="EV 911 door panel development in Graphite"><figcaption>The same door architecture in Graphite.</figcaption></figure>
+          </div>
+          <div class="image-pair">
+            <figure><img src="ev911-console-cork.jpg" alt="EV 911 center console development in Cork"><figcaption>Center console in Cork: modern EV features in a restrained material language.</figcaption></figure>
+            <figure><img src="ev911-console-graphite.jpg" alt="EV 911 center console development in Graphite"><figcaption>Center console in Graphite, with the same feature and material intent.</figcaption></figure>
           </div>
         </div>
-
-        <div class="development-chain">
-          <div class="dev-step"><div class="small">01</div><strong>Direction</strong><p>Product intent, CMF and feature requirements.</p></div>
-          <div class="dev-step"><div class="small">02</div><strong>Rendering</strong><p>Incrementally mature form, proportion and customer-facing language.</p></div>
-          <div class="dev-step"><div class="small">03</div><strong>Surfaces</strong><p>Industrial Design develops component architecture and geometry.</p></div>
-          <div class="dev-step"><div class="small">04</div><strong>Prototype + Revise</strong><p>Physical development exposes fit, material and usability issues.</p></div>
-          <div class="dev-step"><div class="small">05</div><strong>Engineering Handoff</strong><p>Mature intent moves into vehicle integration with controlled requirements.</p></div>
-        </div>
-
-        <div class="render-grid">
-          <div class="render-card"><img src="ev911-door-cork.jpg" alt="Current EV911 door panel development in Cork"><h3>Current door-panel development — Cork</h3><p>Later geometry reflecting the matured interior architecture rather than the early concept render.</p></div>
-          <div class="render-card"><img src="ev911-door-graphite.jpg" alt="Current EV911 door panel development in Graphite"><h3>Current door-panel development — Graphite</h3><p>The same component architecture carried across the scalable CMF strategy.</p></div>
-          <div class="render-card"><img src="ev911-console-cork.jpg" alt="Current EV911 center console development in Cork"><h3>Current center-console development — Cork</h3><p>Modern EV functionality integrated within a restrained physical and material language.</p></div>
-          <div class="render-card"><img src="ev911-console-graphite.jpg" alt="Current EV911 center console development in Graphite"><h3>Current center-console development — Graphite</h3><p>Material and feature intent remain consistent across the alternate interior environment.</p></div>
-        </div>
-
-        <div class="image-trio">
-          <figure><img src="ev911-door-prototype.jpg" alt="EV911 door panel prototype validation"><figcaption>Physical door-panel development used to challenge the nominal design.</figcaption></figure>
-          <figure><img src="ev911-armrest-substrate.jpg" alt="EV911 armrest substrate development"><figcaption>Armrest substrate development—geometry and construction evolve through physical work.</figcaption></figure>
-          <figure><img src="ev911-armrest-trim.jpg" alt="EV911 armrest trim development"><figcaption>Trim development closes the loop between surface geometry, material behavior, seam placement and final appearance.</figcaption></figure>
+        <div class="image-full"><img src="ev911-door-prototype.jpg" alt="EV 911 door panel prototype"></div>
+        <div class="caption">A door panel prototype, built to test the nominal design.</div>
+        <div class="image-pair tall">
+          <figure><img src="ev911-armrest-substrate.jpg" alt="EV 911 armrest substrate development"><figcaption>Armrest substrate: geometry and construction evolve through physical work.</figcaption></figure>
+          <figure><img src="ev911-armrest-trim.jpg" alt="EV 911 armrest trim development"><figcaption>Armrest trim, where surface geometry, material, seam placement and final appearance come together.</figcaption></figure>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-label">04 · CREATE THE DESIGN–ENGINEERING FEEDBACK LOOP</div>
+        <div class="section-label">05 · DESIGN–ENGINEERING LOOP</div>
         <div class="two-col">
-          <h2>Requirements become more specific as the vehicle becomes more real.</h2>
-          <div class="body-copy">
-            <p>Engineering begins with the initial design intent and feature requirements. As packaging, interfaces, controls, manufacturing, or validation expose new constraints, the team comes back for additional design definition. I resolve those questions with the appropriate disciplines, update the Charter as a controlled document, and carry the clarified requirement into the assigned Jira task so the active work and the product definition remain aligned.</p>
-            <p>This creates an iterative loop rather than a one-time handoff: Design defines intent, Engineering tests it against the vehicle, and new technical information is converted back into clearer requirements.</p>
-          </div>
+          <h2>Requirements sharpen as the car gets real.</h2>
+          <div class="body-copy">Engineering starts from the Charter's design intent and feature requirements. When packaging, controls, manufacturing or validation raise new questions, they come back to Design. I resolve each one with the right people, revise the Charter as a controlled document, and tie the updated requirement to the Jira task, so the product definition and the active work stay in step. Soft trim is where I add the most to that conversation: a surface can be right in CAD and still fail once foam, leather, seams and material movement come into play.</div>
         </div>
-
-        <div class="feedback-loop">
-          <div class="loop-step"><div class="small">01</div><strong>Initial Design Intent</strong><p>Feature direction, CMF, visible geometry, customer experience and known constraints.</p></div>
-          <div class="loop-step"><div class="small">02</div><strong>Surface + Prototype</strong><p>Industrial Design and physical development increase definition and expose risk.</p></div>
-          <div class="loop-step"><div class="small">03</div><strong>Engineering Integration</strong><p>Packaging, systems, controls, manufacturing and vehicle interfaces challenge the intent.</p></div>
-          <div class="loop-step"><div class="small">04</div><strong>Requirement Clarification</strong><p>New questions become targeted design requirements rather than informal assumptions.</p></div>
-          <div class="loop-step"><div class="small">05</div><strong>Controlled Revision</strong><p>The Charter is updated so the latest requirement becomes part of the product definition.</p></div>
-          <div class="loop-step"><div class="small">06</div><strong>Jira + Execution</strong><p>The requirement is tied to the active task, owner and development work.</p></div>
+        <div class="image-full"><img src="ev911-foam-strategy-redacted.jpg" alt="EV 911 door top foam strategy"></div>
+        <div class="caption"><strong>Door-top foam strategy.</strong> Substrate prep, foam boundaries, feature locations, material thickness, wrap zones and process sequence, set out so Engineering can design around how the finished part really behaves. Process values withheld.</div>
+        <div class="decisions">
+          <div class="decision"><h3>Stretch &amp; Recovery → Surface Geometry</h3><p>How material elongates and springs back drives radii, draw height and feature shape.</p></div>
+          <div class="decision"><h3>Compression &amp; Build-up → Packaging &amp; Fit</h3><p>The stack of foam, leather, scrim, adhesive and stitching sets support, clearance, and gap and flush.</p></div>
+          <div class="decision"><h3>Shear &amp; Tension → Seams &amp; Retention</h3><p>How material moves across compound surfaces decides seam placement, relief, listing and edge wraps.</p></div>
+          <div class="decision"><h3>Process Variation → Repeatability</h3><p>Sewing, adhesive, operator and assembly effects feed DFM, tolerances and release gates.</p></div>
         </div>
-
-        <div class="technical-example">
-          <img src="ev911-foam-strategy.jpg" alt="EV911 door top foam and upholstery strategy">
-          <div class="technical-copy">
-            <h3>Technical translation example: door-top foam strategy</h3>
-            <p>Soft trim is one place where I can add unusual value to the Engineering conversation. A surface may be nominally correct in CAD and still fail once foam, leather, laminations, holes, edge wraps, seam placement and material movement are introduced.</p>
-            <p>This strategy turns those physical behaviors into an executable development approach—substrate preparation, foam boundaries, feature locations, material thickness, wrap zones and process sequence—so the team can engineer around the real behavior of the finished assembly.</p>
-          </div>
-        </div>
-
-        <div class="translation">
-          <div class="trans-head">SOFT-GOODS BEHAVIOR</div><div class="trans-head">ENGINEERING IMPLICATION</div>
-          <div class="trans-cell"><strong>Stretch / recovery</strong><span>Material elongation and spring-back</span></div><div class="trans-cell"><strong>Surface geometry</strong><span>Radii, draw height, runout and feature shape</span></div>
-          <div class="trans-cell"><strong>Compression / buildup</strong><span>Foam, leather, scrim, adhesive and sewn stack</span></div><div class="trans-cell"><strong>Packaging + fit</strong><span>Support, clearance, gap / flush and interface conditions</span></div>
-          <div class="trans-cell"><strong>Shear / tension</strong><span>Material movement across compound surfaces</span></div><div class="trans-cell"><strong>Seams + retention</strong><span>Relief, seam placement, listing, edge wrap and attachment strategy</span></div>
-          <div class="trans-cell"><strong>Process variation</strong><span>Sewing, adhesive, operator and assembly effects</span></div><div class="trans-cell"><strong>Repeatability</strong><span>DFM, tolerances, validation and release gates</span></div>
-        </div>
-
       </section>
 
       <section class="section">
-        <div class="section-label">05 · CONNECT DESIGN TO BOM, SOURCING &amp; COST</div>
+        <div class="section-label">06 · BOM, SOURCING &amp; COST</div>
         <div class="two-col">
-          <h2>Product definition also determines what gets bought, designed, sourced, and manufactured.</h2>
-          <div class="body-copy">
-            <p>From January through August, I worked with our technician to systematically build the top-level Design BOM. We identified original OTS parts worth retaining, new OTS components needed to support the EV911 feature set, and parts that made more sense to develop as made-to-spec solutions.</p>
-            <p>That structure feeds sourcing and vehicle-level costing while exposing design opportunities. Several replacement parts were disproportionately expensive to purchase new, creating cases where a made-to-spec solution could meet the product need at substantially lower cost and improve program margin.</p>
-          </div>
+          <h2>The BOM is where design meets cost.</h2>
+          <div class="body-copy">From January through August, our technician and I built the EV 911 Design BOM in PLM. It's a full-vehicle structure covering original off-the-shelf parts worth keeping, new off-the-shelf parts for the added features, and parts better developed as made-to-spec. It feeds sourcing and vehicle costing, and it exposed real opportunities: some replacement parts cost so much to buy new that a made-to-spec version met the need for substantially less and improved program margin.</div>
         </div>
-
-        <div class="bom-flow">
-          <div class="bom-card"><div class="small">PATH 01</div><h3>Retain OTS</h3><p>Keep existing components when they satisfy product intent, condition, availability and cost.</p></div>
-          <div class="bom-card"><div class="small">PATH 02</div><h3>Add New OTS</h3><p>Introduce proven components where they support new functionality without unnecessary development.</p></div>
-          <div class="bom-card"><div class="small">PATH 03</div><h3>Develop MTS</h3><p>Create a designed solution when OTS cost, quality, packaging or product fit does not make sense.</p></div>
-          <div class="arrow">→</div>
-          <div class="bom-card"><div class="small">DESIGN BOM</div><h3>Make the product visible</h3><p>Structure the top-level vehicle definition so Design, sourcing and costing are working from the same product.</p></div>
-          <div class="arrow">→</div>
-          <div class="bom-card"><div class="small">BUSINESS EFFECT</div><h3>Sourcing + Cost + Margin</h3><p>Use the BOM to inform purchasing, expose cost drivers, and identify where design can improve value.</p></div>
+        <div class="decisions">
+          <div class="decision"><h3>Retain OTS</h3><p>Keep existing parts that meet intent, condition, availability and cost.</p></div>
+          <div class="decision"><h3>Add New OTS</h3><p>Bring in proven parts for new features without unnecessary development.</p></div>
+          <div class="decision"><h3>Develop Made-to-Spec</h3><p>Design our own part when buying doesn't make sense on cost, quality, packaging or fit.</p></div>
+          <div class="decision"><h3>One Shared View</h3><p>Design, sourcing and costing all work from the same product structure.</p></div>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-label">OUTCOME · THE VISIBLE PRODUCT IS ONLY HALF THE STORY</div>
-        <div class="outcome">The EV911 has required me to define the product while simultaneously building the communication and development system around it—connecting customer intent, CMF, surfaces, prototypes, Engineering requirements, controlled documentation, BOM, sourcing, cost, and physical execution.</div>
-        <p class="closing">The value is the combination: staying technically close enough to understand the physical product while creating the structure, communication, and ownership a multidisciplinary team needs to make better decisions and preserve design intent through execution.</p>
+        <div class="section-label">07 · OUTCOME</div>
+        <div class="result">The EV 911 went from a handful of concept anchors to a fully defined product, with documented intent, controlled requirements, a complete CMF and a Design BOM. Kindred also gained a product-development framework built for future programs.</div>
+        <div class="image-full"><img src="ev911-dash.jpg" alt="EV 911 dashboard development"></div>
+        <div class="caption">Dashboard.</div>
+        <div class="image-pair tall">
+          <figure><img src="ev911-seat-final.jpg" alt="EV 911 seating development"><figcaption>Seating and interior integration.</figcaption></figure>
+          <figure><img src="ev911-carpet-final.jpg" alt="EV 911 prototype interior"><figcaption>The prototype interior, built in-house.</figcaption></figure>
+        </div>
+      </section>
 
-        <div class="image-trio">
-          <figure><img src="ev911-dash.jpg" alt="EV911 dashboard development"><figcaption>Dashboard development.</figcaption></figure>
-          <figure><img src="ev911-seat-final.jpg" alt="EV911 seating development"><figcaption>Seating and interior integration.</figcaption></figure>
-          <figure><img src="ev911-carpet-final.jpg" alt="EV911 interior development"><figcaption>Physical interior execution.</figcaption></figure>
+      <section class="section">
+        <div class="section-label">THE BIGGER PICTURE</div>
+        <div class="two-col">
+          <h2>Close to the product, and the process.</h2>
+          <div class="body-copy">The value is in doing both: staying close enough to the physical product to know what will work, while building the structure, communication and ownership a multidisciplinary team needs to make good decisions and protect design intent all the way to production.</div>
         </div>
       </section>
 
