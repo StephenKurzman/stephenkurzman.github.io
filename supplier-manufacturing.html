@@ -54,8 +54,12 @@
     .result { max-width: 900px; font-size: clamp(24px, 3vw, 38px); line-height: 1.45; letter-spacing: -.015em; }
 
     .next { padding: 64px 0 76px; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 30px; font-size: 12px; letter-spacing: .12em; }
+    footer { padding: 44px 0; border-top: 1px solid #ddd; display: flex; justify-content: space-between; gap: 20px; font-size: 13px; color: #555; }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a:hover { opacity: .55; }
 
     @media (max-width: 800px) {
+      footer { flex-direction: column; }
       header { align-items: flex-start; gap: 24px; }
       nav { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
       .project-head { padding-top: 52px; }
@@ -79,27 +83,30 @@
     }
   </style>
 
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body data-page="cobra">
   <div class="container">
     <header>
-      <div class="name"><a href="index.html">STEPHEN KURZMAN</a></div>
+      <div class="name"><a href="index.html" aria-label="Stephen Kurzman, home"><svg class="logo" viewBox="0 0 43 49" width="36" height="41" aria-hidden="true" style="isolation:isolate"><polygon style="mix-blend-mode:multiply" points="5.1,0 31.1,0 27,15 1,15" fill="#CA7F7A"/><polygon style="mix-blend-mode:multiply" points="8.1,11 34.1,11 30,26 4,26" fill="#DAB059"/><polygon style="mix-blend-mode:multiply" points="11.1,22 37.1,22 33,37 7,37" fill="#B98351"/><polygon style="mix-blend-mode:multiply" points="14.1,33 40.1,33 36,48 10,48" fill="#6097B9"/></svg><span class="mark">STEPHEN KURZMAN</span></a></div>
       <nav>
-        <a href="index.html#work">WORK</a>
+        <a class="active" href="index.html#work">WORK</a>
         <a href="index.html#expertise">EXPERTISE</a>
         <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
+        <a href="index.html#contact">CONTACT</a>
+        <a href="Stephen-Kurzman-Resume.pdf" target="_blank" rel="noopener">RESUME</a>
       </nav>
     </header>
     <main>
       <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
-        <div class="kicker">KINDRED MOTORWORKS · SUPPLIER &amp; MANUFACTURING DEVELOPMENT</div>
+        <div class="kicker"><svg class="chip" viewBox="0 0 20 11" width="20" height="11" aria-hidden="true"><polygon points="3,0 20,0 17,11 0,11" fill="#B98351"/></svg>KINDRED MOTORWORKS · SUPPLIER &amp; MANUFACTURING DEVELOPMENT</div>
         <h1>Bronco Seating Supplier Development</h1>
         <p class="intro">Developing a new seating supplier into a production-ready partner, on a tight launch window and to Kindred's standard.</p>
       </section>
 
-      <div class="hero-image"><img src="cobra-hero.jpg" alt="Finished Kindred Bronco interior with Cobra seating installed"></div>
+      <div class="hero-image"><img src="cobra-hero-new.jpg" alt="Finished Kindred Bronco interior with Cobra seating installed"></div>
 
       <section class="meta-grid">
         <div><div class="meta-label">ROLE</div><div class="meta-value">Program Manager, Interior &amp; Trim</div></div>
@@ -173,7 +180,7 @@
           <div class="decision"><h3>Alignment &amp; Acceptance</h3><p>Pattern alignment and clear "Not OK" conditions.</p></div>
           <div class="decision"><h3>Configuration &amp; Retention</h3><p>Material and thread configuration, revision status, and seat-specific construction and retention.</p></div>
         </div>
-        <div class="image-trio docs">
+        <div class="image-trio docs panel">
           <figure>
             <img src="cobra-sewing-spec-redacted.jpg" alt="Technical sewing specification defining seam allowance, thread, needle, stitch length and Not OK criteria">
             <figcaption>Kindred's first technical sewing spec, which I wrote: seam types, sewing setup and explicit Not OK conditions.</figcaption>
@@ -216,7 +223,7 @@
             <figcaption>Working on the shop floor to settle patterns and process before production.</figcaption>
           </figure>
         </div>
-        <div class="decisions">
+        <div class="decisions panel">
           <div class="decision"><h3>Foam &amp; Surface</h3><p>Trained trimming techniques around pleats and joining seams, and adjusted stitch count for a flatter, more even A-surface.</p></div>
           <div class="decision"><h3>Sewing Setup</h3><p>Changed the needle size and type and the thread tension for the specified thread, and removed a perimeter sewing step that restricted stretch.</p></div>
           <div class="decision"><h3>Retention &amp; Patterns</h3><p>Moved LeMans to J-clip-to-J-clip retention, which eliminated stapling and made installation consistent seat to seat. Changed the Classic GT listing method and tuned the production patterns before release.</p></div>
@@ -250,7 +257,7 @@
         <p class="caption grid-caption">Batch production at Cobra.</p>
       </section>
 
-      <section class="section">
+      <section class="section band-tint">
         <div class="section-label">08 · OUTCOME</div>
         <div class="result">All 80 vehicle sets arrived on time and met every quality standard. The move to Cobra cut seat cost by roughly $2,000 per vehicle.</div>
       </section>
@@ -268,6 +275,8 @@
         <a href="product-design-leadership.html">PRODUCT &amp; DESIGN LEADERSHIP →</a>
       </div>
     </main>
+    <footer><div>Stephen Kurzman · San Francisco Bay Area</div><div class="footer-links"><a href="mailto:SteveKurzman@hotmail.com">SteveKurzman@hotmail.com</a><a href="https://www.linkedin.com/in/stephenkurzman" target="_blank" rel="noopener">LinkedIn</a></div></footer>
   </div>
+  <script src="site.js" defer></script>
 </body>
 </html>

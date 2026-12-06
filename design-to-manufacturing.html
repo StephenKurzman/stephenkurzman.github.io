@@ -68,13 +68,14 @@
       .image-pair, .decisions { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body data-page="bus">
   <div class="container">
     <header>
-      <div class="name"><a href="index.html">STEPHEN KURZMAN</a></div>
+      <div class="name"><a href="index.html" aria-label="Stephen Kurzman, home"><svg class="logo" viewBox="0 0 43 49" width="36" height="41" aria-hidden="true" style="isolation:isolate"><polygon style="mix-blend-mode:multiply" points="5.1,0 31.1,0 27,15 1,15" fill="#CA7F7A"/><polygon style="mix-blend-mode:multiply" points="8.1,11 34.1,11 30,26 4,26" fill="#DAB059"/><polygon style="mix-blend-mode:multiply" points="11.1,22 37.1,22 33,37 7,37" fill="#B98351"/><polygon style="mix-blend-mode:multiply" points="14.1,33 40.1,33 36,48 10,48" fill="#6097B9"/></svg><span class="mark">STEPHEN KURZMAN</span></a></div>
       <nav>
-        <a href="index.html#work">WORK</a>
+        <a class="active" href="index.html#work">WORK</a>
         <a href="index.html#expertise">EXPERTISE</a>
         <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
@@ -86,7 +87,7 @@
     <main>
       <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
-        <div class="kicker">KINDRED MOTORWORKS · DESIGN TO MANUFACTURING</div>
+        <div class="kicker"><svg class="chip" viewBox="0 0 20 11" width="20" height="11" aria-hidden="true"><polygon points="3,0 20,0 17,11 0,11" fill="#DAB059"/></svg>KINDRED MOTORWORKS · DESIGN TO MANUFACTURING</div>
         <h1>EV VW Bus Interior Development</h1>
         <p class="intro">Turning a one-off prototype into a documented, supplier-ready interior, built for repeatable low-volume production.</p>
       </section>
@@ -116,7 +117,7 @@
           <h2>The hardest problems were the ones you can't see.</h2>
           <div class="body-copy">I led weekly reviews with the Directors of Design, Engineering and R&amp;D, a thermal engineer, and two outside development partners. I set the milestones, cleared blockers, managed a six-figure development budget, and kept the executive team updated on progress and cost. I didn't own every CAD surface. I owned the decisions, the schedule and the path to production.</div>
         </div>
-        <div class="image-full"><img src="kindred-vw-bus-cad.png" alt="CAD packaging view of Kindred EV VW Bus interior architecture"></div>
+        <div class="image-full panel"><img src="kindred-vw-bus-cad.png" alt="CAD packaging view of Kindred EV VW Bus interior architecture"></div>
         <div class="caption">Packaging study bringing seating, HVAC, electrical, furniture and trim together within the vehicle structure.</div>
       </section>
 
@@ -126,14 +127,14 @@
           <h2>Turning craftsmanship into controlled parts.</h2>
           <div class="body-copy">The prototype's soft goods and trim relied on solutions that only worked once. I replaced them with drawings, specifications and PLM records. I put every part under change control, gave each one a supplier, and set the quality and assembly standards so each could be built consistently.</div>
         </div>
-        <div class="image-pair">
-          <figure>
-            <img src="kindred-vw-bus-development.jpg" alt="Kindred EV VW Bus interior during development">
-            <figcaption>Mid-development, with the structure and packaging exposed. Each of these interfaces had to become a repeatable assembly.</figcaption>
-          </figure>
+        <div class="image-pair asym">
           <figure>
             <img src="kindred-vw-bus-hands-on.jpg" alt="Stephen Kurzman evaluating Kindred VW Bus interior development">
             <figcaption>Checking trim fit and component interfaces firsthand during development.</figcaption>
+          </figure>
+          <figure>
+            <img src="kindred-vw-bus-development.jpg" alt="Kindred EV VW Bus interior during development">
+            <figcaption>Mid-development, with the structure and packaging exposed. Each of these interfaces had to become a repeatable assembly.</figcaption>
           </figure>
         </div>
       </section>
@@ -144,7 +145,7 @@
           <h2>Every decision was a tradeoff.</h2>
           <div class="body-copy">Appearance, function, supplier capability, assembly, serviceability and cost all pulled in different directions. These were the calls that shaped the program.</div>
         </div>
-        <div class="decisions">
+        <div class="decisions panel">
           <div class="decision"><h3>Architecture & Packaging</h3><p>Reworked the interior layout around the battery, HVAC and swivel seat without giving up the cabin experience the design was built on.</p></div>
           <div class="decision"><h3>Materials & Construction</h3><p>Led material selection and secured Design's approval, weighing appearance and feel against durability, cost and what suppliers could reliably make.</p></div>
           <div class="decision"><h3>Supplier Industrialization</h3><p>Chose and developed outside partners for soft trim, seating, interior parts and furniture, selected for their ability to repeat the work at volume.</p></div>
@@ -158,6 +159,8 @@
           <h2>A finished cabin that can be built again.</h2>
           <div class="body-copy">Seating, soft trim, side panels, flooring, furniture and HVAC came together as one interior that suppliers could produce and Kindred could build in low volume.</div>
         </div>
+        <div class="image-full"><img src="kindred-vw-bus-production-cabin.jpg" alt="Production Kindred VW Bus cabin with the Golden Gate Bridge through the windows"></div>
+        <div class="caption">The production cabin: the same character as the prototype, now built from controlled, repeatable parts.</div>
         <div class="image-pair">
           <figure>
             <img src="kindred-vw-bus-rear-interior.jpg" alt="Finished rear cabin of Kindred EV VW Bus">
@@ -170,7 +173,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section band-tint">
         <div class="section-label">06 · OUTCOME</div>
         <div class="result">In 13 months, a one-off prototype became a production-intent interior, with every seat, panel and trim part documented, sourced and backed by clear quality and process controls.</div>
         <div class="image-full"><img src="kindred-vw-bus-lifestyle.jpg" alt="Original Kindred VW Bus prototype interior in use"></div>
@@ -192,5 +195,6 @@
     </main>
     <footer><div>Stephen Kurzman · San Francisco Bay Area</div><div class="footer-links"><a href="mailto:SteveKurzman@hotmail.com">SteveKurzman@hotmail.com</a><a href="https://www.linkedin.com/in/stephenkurzman" target="_blank" rel="noopener">LinkedIn</a></div></footer>
   </div>
+  <script src="site.js" defer></script>
 </body>
 </html>

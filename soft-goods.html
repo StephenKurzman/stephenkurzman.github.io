@@ -81,13 +81,14 @@
     }
   </style>
 
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body data-page="soft">
   <div class="container">
     <header>
-      <div class="name"><a href="index.html">STEPHEN KURZMAN</a></div>
+      <div class="name"><a href="index.html" aria-label="Stephen Kurzman, home"><svg class="logo" viewBox="0 0 43 49" width="36" height="41" aria-hidden="true" style="isolation:isolate"><polygon style="mix-blend-mode:multiply" points="5.1,0 31.1,0 27,15 1,15" fill="#CA7F7A"/><polygon style="mix-blend-mode:multiply" points="8.1,11 34.1,11 30,26 4,26" fill="#DAB059"/><polygon style="mix-blend-mode:multiply" points="11.1,22 37.1,22 33,37 7,37" fill="#B98351"/><polygon style="mix-blend-mode:multiply" points="14.1,33 40.1,33 36,48 10,48" fill="#6097B9"/></svg><span class="mark">STEPHEN KURZMAN</span></a></div>
       <nav>
-        <a href="index.html#work">WORK</a>
+        <a class="active" href="index.html#work">WORK</a>
         <a href="index.html#expertise">EXPERTISE</a>
         <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
@@ -99,12 +100,13 @@
     <main>
       <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
-        <div class="kicker">CUSTOM STITCHING CO. · KINDRED MOTORWORKS · SOFT GOODS</div>
+        <div class="kicker"><svg class="chip" viewBox="0 0 20 11" width="20" height="11" aria-hidden="true"><polygon points="3,0 20,0 17,11 0,11" fill="#CA7F7A"/></svg>CUSTOM STITCHING CO. · KINDRED MOTORWORKS · SOFT GOODS</div>
         <h1>Soft Goods &amp; Physical Product Development</h1>
         <p class="intro">Patterning and building complex trim by hand, to a standard where every seam, surface and detail has to be right.</p>
       </section>
 
-      <div class="hero-image"><img src="cs-hero-camaro.jpg" alt="Finished high-end automotive interior by Custom Stitching Co."></div>
+      <div class="hero-image"><img src="cs-hero-camaro.jpg" alt="Ambition Road &rsquo;69 Camaro interior, upholstered by Custom Stitching Co."></div>
+      <p class="caption hero-caption">Ambition Road&rsquo;s &rsquo;69 Camaro, with an interior by Custom Stitching. Featured in <a href="https://www.wheelhubmag.com/back-issues/issue-27" target="_blank" rel="noopener">Wheel Hub magazine</a>.</p>
 
       <section class="meta-grid">
         <div><div class="meta-label">ROLE</div><div class="meta-value">Pattern development, trim and production</div></div>
@@ -121,11 +123,11 @@
         </div>
         <div class="image-pair tall">
           <figure>
-            <img src="sg-rr-substrate.jpg" alt="Range Rover original seat foam and substrate">
-            <figcaption>The original foam and substrate set the hard points for the new trim.</figcaption>
+            <img src="sg-rr-hero.jpg" alt="Finished classic Range Rover interior re-trim">
+            <figcaption>The finished interior: new materials, with the restraint of the original.</figcaption>
           </figure>
           <figure>
-            <img src="sg-rr-seat.jpg" alt="Finished Range Rover leather seat">
+            <img src="sg-rr-seat.jpg" alt="Finished Range Rover front seat">
             <figcaption><strong>Pattern tuning.</strong> The new material and topstitched welting needed refined seam geometry so every surface would lie naturally.</figcaption>
           </figure>
         </div>
@@ -139,12 +141,16 @@
             <figcaption>I developed the pattern from scratch around a hard part with no allowance for upholstery.</figcaption>
           </figure>
         </div>
-        <div class="image-trio">
-          <figure><img src="sg-rr-hero.jpg" alt="Finished classic Range Rover interior re-trim"></figure>
-          <figure><img src="sg-rr-rear-detail.jpg" alt="Finished Range Rover rear seating detail"></figure>
-          <figure><img src="sg-rr-rear.jpg" alt="Finished Range Rover rear seating"></figure>
+        <div class="image-pair tall">
+          <figure>
+            <img src="sg-rr-substrate-mirror.jpg" alt="Range Rover original rear seat foam and substrate">
+            <figcaption>The original rear seat foam and substrate set the hard points for the new trim.</figcaption>
+          </figure>
+          <figure>
+            <img src="sg-rr-rear.jpg" alt="Finished Range Rover rear seating">
+            <figcaption>The finished rear seat, built over that same foundation.</figcaption>
+          </figure>
         </div>
-        <p class="caption grid-caption">The finished interior: new materials, with the restraint of the original.</p>
       </section>
 
       <section class="section">
@@ -164,15 +170,13 @@
             <img src="sg-911-seat-final.jpg" alt="Kindred EV 911 finished prototype seat">
           </figure>
         </div>
-        <div class="image-pair tall">
-          <figure>
-            <img src="sg-911-armrest-seam.jpg" alt="Kindred EV 911 armrest hand-sewn inner seam">
-            <figcaption><strong>Simple surfaces leave nowhere to hide.</strong> The armrest pattern had to allow for material stretch while holding the shape needed for a precise hand-sewn inside seam. Patterning, sewing, stitch count and installation all had to come together for the seam to run true.</figcaption>
-          </figure>
-          <figure>
-            <img src="sg-911-armrest-final.jpg" alt="Completed Kindred EV 911 armrest trim">
-          </figure>
+        <div class="image-quad">
+          <figure><img src="sg-911-armrest-pattern.jpg" alt="EV 911 armrest patterns laid out on the hide"></figure>
+          <figure><img src="sg-911-armrest-cover.jpg" alt="EV 911 armrest sewn suede cover"></figure>
+          <figure><img src="sg-911-armrest-seam.jpg" alt="EV 911 armrest hand-sewn inner seam"></figure>
+          <figure><img src="sg-911-armrest-final-crop.jpg" alt="Finished full-length EV 911 armrest"></figure>
         </div>
+        <p class="caption grid-caption"><strong>Simple surfaces leave nowhere to hide.</strong> Left to right: patterns laid out on the hide, the sewn suede cover, the hand-sewn inside seam, and the finished armrest. Patterning, sewing, stitch count and installation all had to come together for the seam to run true.</p>
         <div class="image-full"><img src="sg-911-door-final.jpg" alt="Finished Kindred EV 911 door panel"></div>
         <div class="image-pair tall">
           <figure><img src="sg-911-stitch-dev.jpg" alt="Kindred EV 911 stitch and surface development"></figure>
@@ -199,16 +203,19 @@
             <img src="sg-bike-set.jpg" alt="Custom brown leather Street Glide fairing, console and seat set">
           </figure>
           <figure>
+            <img src="sg-bike-fairing-final.jpg" alt="Finished upholstered Harley-Davidson fairing">
+            <figcaption>The upholstered fairing became a Custom Stitching signature and set our work apart in the custom motorcycle market.</figcaption>
+          </figure>
+        </div>
+        <div class="image-pair tall">
+          <figure>
             <img src="sg-bike-fairing-dev.jpg" alt="Street Glide fairing multi-piece trim development">
             <figcaption><strong>Multi-piece alignment.</strong> Seam placement and pattern shape had to work across a large compound surface with no existing trim layout.</figcaption>
           </figure>
+          <figure>
+            <img src="sg-bike-seat.jpg" alt="Finished brown leather motorcycle seat installed on Harley-Davidson">
+          </figure>
         </div>
-        <div class="image-trio">
-          <figure><img src="sg-bike-fairing-detail.jpg" alt="Brown leather motorcycle fairing seam and edge detail"></figure>
-          <figure><img src="sg-bike-fairing-final.jpg" alt="Finished upholstered Harley-Davidson fairing"></figure>
-          <figure><img src="sg-bike-seat.jpg" alt="Finished brown leather motorcycle seat installed on Harley-Davidson"></figure>
-        </div>
-        <p class="caption grid-caption">The upholstered fairing became a Custom Stitching signature and set our work apart in the custom motorcycle market.</p>
       </section>
 
       <section class="section">
@@ -221,7 +228,7 @@
           <figure><img src="sg-process-1.jpg" alt="Custom stitch pattern development"></figure>
           <figure><img src="sg-process-2.jpg" alt="Completed sewn motorcycle seat panels"></figure>
           <figure><img src="sg-process-3.jpg" alt="Stephen Kurzman assembling a custom seat"></figure>
-          <figure><img src="sg-process-4.jpg" alt="Finished custom seat with precision stitch pattern"></figure>
+          <figure><img src="sg-process-4-crop.jpg" alt="Finished custom seat with precision stitch pattern"></figure>
         </div>
         <p class="caption grid-caption">Left to right: stitch layout on the pattern, sewn panels, final assembly, and a finished seat that shows what that level of accuracy looks like.</p>
       </section>
@@ -232,26 +239,23 @@
           <h2>Scaling the craft without losing it.</h2>
           <div class="body-copy">As demand for the Custom Stitching look grew, the job became producing hundreds of seats without losing the quality people were paying for. I kept a familiar OEM Harley-Davidson seat base, developed standard and material-specific patterns, and treated patterns, material yield, cutting, sewing, build-up and final quality as one connected system.</div>
         </div>
-        <div class="decisions">
-          <div class="decision"><h3>350–400 Seats a Year</h3><p>Sustained over consecutive years as the program matured.</p></div>
+        <div class="decisions panel">
+          <div class="decision"><h3>350–400+ Seats a Year</h3><p>Sustained over consecutive years as the program matured.</p></div>
           <div class="decision"><h3>Staged Production</h3><p>I split the work into teardown/build and cut/sew roles and assigned tasks by difficulty, so no single craftsperson had to build every seat.</p></div>
           <div class="decision"><h3>A Team That Trains Itself</h3><p>I trained each role directly, then developed experienced team members who could train the newer technicians.</p></div>
           <div class="decision"><h3>Nationwide Wholesale</h3><p>Wholesale accounts took the product well beyond local custom work.</p></div>
         </div>
-        <div class="image-quad">
+        <div class="image-quad five">
           <figure><img src="sg-prod-hide.jpg" alt="Leather hide layout for repeat-production motorcycle seats"></figure>
-          <figure><img src="sg-prod-workstation.jpg" alt="Repeat-production motorcycle seat workstation"></figure>
-          <figure><img src="sg-prod-sewing.jpg" alt="Repeat-production sewing operation"></figure>
-          <figure><img src="sg-prod-finished.jpg" alt="Finished Custom Stitching production seat"></figure>
-        </div>
-        <div class="image-pair tall">
-          <figure><img src="sg-prod-detail.jpg" alt="Signature parallel stitch spacing detail"></figure>
+          <figure><img src="sg-prod-workstation.jpg" alt="Cut-and-sew station with red seat inserts"></figure>
+          <figure><img src="sg-prod-sewing.jpg" alt="Sewing the red seat insert"></figure>
+          <figure><img src="sg-prod-red-seat.jpg" alt="Finished black seat with red insert and signature parallel stitching"></figure>
           <figure><img src="sg-prod-batch.jpg" alt="Multiple Custom Stitching seats in production"></figure>
         </div>
-        <p class="caption grid-caption"><strong>Consistency in the details.</strong> The parallel stitch spacing became part of the product's identity, and the whole team had to hold it seat after seat.</p>
+        <p class="caption grid-caption"><strong>Consistency in the details.</strong> Left to right: cutting the hide, the cut-and-sew station, sewing the red insert, the finished seat, and a production batch. The parallel stitch spacing became part of the product's identity, and the whole team had to hold it seat after seat.</p>
       </section>
 
-      <section class="section">
+      <section class="section band-tint">
         <div class="section-label">06 · TECHNICAL APPROACH</div>
         <div class="result">Start with the material and its limits. Understand the foam and substrate. Control how the material moves. Lock in retention and construction. Then solve for manufacturability, quality, cost and timing.</div>
       </section>
@@ -271,5 +275,6 @@
     </main>
     <footer><div>Stephen Kurzman · San Francisco Bay Area</div><div class="footer-links"><a href="mailto:SteveKurzman@hotmail.com">SteveKurzman@hotmail.com</a><a href="https://www.linkedin.com/in/stephenkurzman" target="_blank" rel="noopener">LinkedIn</a></div></footer>
   </div>
+  <script src="site.js" defer></script>
 </body>
 </html>

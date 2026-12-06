@@ -83,13 +83,14 @@
     }
   </style>
 
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body data-page="ev911">
   <div class="container">
     <header>
-      <div class="name"><a href="index.html">STEPHEN KURZMAN</a></div>
+      <div class="name"><a href="index.html" aria-label="Stephen Kurzman, home"><svg class="logo" viewBox="0 0 43 49" width="36" height="41" aria-hidden="true" style="isolation:isolate"><polygon style="mix-blend-mode:multiply" points="5.1,0 31.1,0 27,15 1,15" fill="#CA7F7A"/><polygon style="mix-blend-mode:multiply" points="8.1,11 34.1,11 30,26 4,26" fill="#DAB059"/><polygon style="mix-blend-mode:multiply" points="11.1,22 37.1,22 33,37 7,37" fill="#B98351"/><polygon style="mix-blend-mode:multiply" points="14.1,33 40.1,33 36,48 10,48" fill="#6097B9"/></svg><span class="mark">STEPHEN KURZMAN</span></a></div>
       <nav>
-        <a href="index.html#work">WORK</a>
+        <a class="active" href="index.html#work">WORK</a>
         <a href="index.html#expertise">EXPERTISE</a>
         <a href="index.html#experience">EXPERIENCE</a>
         <a href="index.html#about">ABOUT</a>
@@ -100,12 +101,12 @@
     <main>
       <section class="project-head">
         <a class="back" href="index.html#work">← BACK TO SELECTED WORK</a>
-        <div class="kicker">KINDRED MOTORWORKS · PRODUCT &amp; DESIGN LEADERSHIP</div>
+        <div class="kicker"><svg class="chip" viewBox="0 0 20 11" width="20" height="11" aria-hidden="true"><polygon points="3,0 20,0 17,11 0,11" fill="#6097B9"/></svg>KINDRED MOTORWORKS · PRODUCT &amp; DESIGN LEADERSHIP</div>
         <h1>EV 911 Product &amp; Design Leadership</h1>
         <p class="intro">Defining a new vehicle while building the documents and processes Kindred needed to develop it.</p>
       </section>
 
-      <div class="hero-image"><img src="ev911-hero.jpg" alt="Kindred EV 911 interior development"></div>
+      <div class="hero-image"><img src="sg-911-door-final.jpg" alt="Finished Kindred EV 911 door panel"></div>
 
       <section class="meta-grid">
         <div><div class="meta-label">ROLE</div><div class="meta-value">Design Manager (first program in the role)</div></div>
@@ -120,7 +121,7 @@
           <h2>Define the car. Build the system to do it.</h2>
           <div class="body-copy">When I stepped into the role, the EV 911 had only a few fixed points: a narrow-body 911 SC G-Series platform, Fuchs-style wheels, and the intent to modernize the car without losing its identity. Kindred also had no formal way to hand design intent to Engineering. I set the interior design direction, took it through executive approvals, and wrote Kindred's first Product Charter at the same time. Rev 001 was released in late March, less than four months after I started.</div>
         </div>
-        <div class="image-full"><img src="ev911-charter-overview-redacted.jpg" alt="Sanitized EV 911 Master Design Charter cover and contents"></div>
+        <div class="image-full panel"><img src="ev911-charter-overview-redacted.png" alt="Sanitized EV 911 Master Design Charter cover and contents"></div>
         <div class="caption">The Product Charter, with the document number and date withheld. It's a living, controlled document: when development raises a new question, the requirement is clarified, revised and carried back into the active Engineering work.</div>
         <div class="decisions">
           <div class="decision"><h3>Expectations</h3><p>Brand, Customer, Design and Performance Expectations define what the vehicle should be.</p></div>
@@ -136,7 +137,7 @@
           <h2>Six firsts for Kindred.</h2>
           <div class="body-copy">Much of the EV 911's value is in the documents behind it, which set how Kindred defines a vehicle. I wrote each one from scratch, and all of them are change-controlled in PLM.</div>
         </div>
-        <div class="decisions">
+        <div class="decisions panel">
           <div class="decision"><h3>High Level Product Charter</h3><p>Brand, Customer, Design and Performance Expectations, with a Feature Specification for each feature. It's Design's formal handoff to Engineering.</p></div>
           <div class="decision"><h3>Material Specification</h3><p>The standard for materials used across the vehicle.</p></div>
           <div class="decision"><h3>Paint Specification</h3><p>Exterior colors, paint mapping and finish requirements.</p></div>
@@ -152,24 +153,24 @@
           <h2>Real choice, without runaway complexity.</h2>
           <div class="body-copy">I own the EV 911's full CMF: exterior paint and mapping, interior soft materials, foam densities, metal finishes, and plastic and rubber textures and durometers. Kindred favors a few well-resolved options, so I built interior and exterior as one system. There are two complete interiors, warm Cork and cool Graphite, paired across an exterior palette that grew from eight colors to ten. Customers get real choice with fewer unique build paths.</div>
         </div>
-        <div class="image-pair">
+        <div class="image-pair fit">
           <figure>
-            <img src="ev911-cmf-cork-tight.jpg" alt="EV 911 Cork warm interior CMF storyboard">
+            <img src="ev911-cmf-cork.jpg" alt="EV 911 Cork warm interior CMF storyboard">
             <figcaption><strong>Cork, the warm interior.</strong> Leather and trim direction shown with the rendered cabin as one environment.</figcaption>
           </figure>
           <figure>
-            <img src="ev911-cmf-graphite-tight.jpg" alt="EV 911 Graphite cool interior CMF storyboard">
+            <img src="ev911-cmf-graphite.jpg" alt="EV 911 Graphite cool interior CMF storyboard">
             <figcaption><strong>Graphite, the cool interior.</strong> The same architecture and options in a cool palette.</figcaption>
           </figure>
         </div>
-        <div class="image-pair fit">
+        <div class="image-pair tall">
           <figure>
-            <img src="ev911-exterior-rendered-colors.jpg" alt="All eight EV 911 rendered exterior colorways">
-            <figcaption>All eight original exterior colors, rendered on the full car so hue, value and period feel could be judged together.</figcaption>
+            <img src="ev911-palette-original.jpg" alt="Original eight-color EV 911 exterior palette board">
+            <figcaption>The original eight colors, each rendered on the full car and matched to a sprayed sample.</figcaption>
           </figure>
           <figure>
-            <img src="ev911-exterior-paint-samples.jpg" alt="All eight EV 911 physical exterior paint samples">
-            <figcaption>The same eight colors as sprayed samples, checked for metallic effect, depth and finish before joining the palette.</figcaption>
+            <img src="ev911-palette-final.jpg" alt="Final ten-color EV 911 exterior palette board">
+            <figcaption>The final ten-color palette, presented the same way: render beside sample, so customers judge the real finish.</figcaption>
           </figure>
         </div>
         <div class="decisions">
@@ -178,6 +179,8 @@
           <div class="decision"><h3>Physical Storyboards</h3><p>Built to make the material and color relationships tangible for Design, leadership and operations.</p></div>
           <div class="decision"><h3>Design Studio</h3><p>I set up and curate Kindred's Design Studio, where the boards support internal reviews and customer visits. They've contributed to multiple sales and pre-orders.</p></div>
         </div>
+        <div class="image-full"><img src="ev911-design-studio.jpg" alt="Kindred Design Studio with CMF boards and component displays"></div>
+        <div class="caption">Kindred's Design Studio, which I set up and curate. It brings the CMF boards and physical components together for internal reviews and customer visits.</div>
       </section>
 
       <section class="section">
@@ -204,9 +207,11 @@
         </div>
         <div class="image-full"><img src="ev911-door-prototype.jpg" alt="EV 911 door panel prototype"></div>
         <div class="caption">A door panel prototype, built to test the nominal design.</div>
+        <div class="image-full"><img src="ev911-prototype-evolution.jpg" alt="EV 911 armrest prototypes from foam to finished substrate beside the design drawing"></div>
+        <div class="caption">Prototype evolution: foam, primed and finished armrest substrates beside the drawing they came from.</div>
         <div class="image-pair tall">
-          <figure><img src="ev911-armrest-substrate.jpg" alt="EV 911 armrest substrate development"><figcaption>Armrest substrate: geometry and construction evolve through physical work.</figcaption></figure>
-          <figure><img src="ev911-armrest-trim.jpg" alt="EV 911 armrest trim development"><figcaption>Armrest trim, where surface geometry, material, seam placement and final appearance come together.</figcaption></figure>
+          <figure><img src="ev911-armrest-substrate.jpg" alt="Bare EV 911 armrest substrate"><figcaption>The bare armrest substrate, with trenches designed to capture the selvage.</figcaption></figure>
+          <figure><img src="ev911-armrest-test.jpg" alt="Trimmed EV 911 armrest test piece"><figcaption>A trimmed test piece, used to verify the selvage trenches and confirm the surface geometry before committing to production patterns.</figcaption></figure>
         </div>
       </section>
 
@@ -216,7 +221,7 @@
           <h2>Requirements sharpen as the car gets real.</h2>
           <div class="body-copy">Engineering starts from the Charter's design intent and feature requirements. When packaging, controls, manufacturing or validation raise new questions, they come back to Design. I resolve each one with the right people, revise the Charter as a controlled document, and tie the updated requirement to the Jira task, so the product definition and the active work stay in step. Soft trim is where I add the most to that conversation: a surface can be right in CAD and still fail once foam, leather, seams and material movement come into play.</div>
         </div>
-        <div class="image-full"><img src="ev911-foam-strategy-redacted.jpg" alt="EV 911 door top foam strategy"></div>
+        <div class="image-full panel"><img src="ev911-foam-strategy-redacted.jpg" alt="EV 911 door top foam strategy"></div>
         <div class="caption"><strong>Door-top foam strategy.</strong> Substrate prep, foam boundaries, feature locations, material thickness, wrap zones and process sequence, set out so Engineering can design around how the finished part really behaves. Process values withheld.</div>
         <div class="decisions">
           <div class="decision"><h3>Stretch &amp; Recovery → Surface Geometry</h3><p>How material elongates and springs back drives radii, draw height and feature shape.</p></div>
@@ -240,7 +245,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section band-tint">
         <div class="section-label">07 · OUTCOME</div>
         <div class="result">The EV 911 went from a handful of concept anchors to a fully defined product, with documented intent, controlled requirements, a complete CMF and a Design BOM. Kindred also gained a product-development framework built for future programs.</div>
         <div class="image-full"><img src="ev911-dash.jpg" alt="EV 911 dashboard development"></div>
@@ -255,7 +260,7 @@
         <div class="section-label">THE BIGGER PICTURE</div>
         <div class="two-col">
           <h2>Close to the product, and the process.</h2>
-          <div class="body-copy">The value is in doing both: staying close enough to the physical product to know what will work, while building the structure, communication and ownership a multidisciplinary team needs to make good decisions and protect design intent all the way to production.</div>
+          <div class="body-copy">The value is in doing both: staying close enough to the physical product to know what will work, while building the structure, communication and ownership a multidisciplinary team needs to make good decisions and protect design intent all the way to production. The framework was built to outlast the program, so each new vehicle starts further ahead than the last.</div>
         </div>
       </section>
 
@@ -266,5 +271,6 @@
     </main>
     <footer><div>Stephen Kurzman · San Francisco Bay Area</div><div class="footer-links"><a href="mailto:SteveKurzman@hotmail.com">SteveKurzman@hotmail.com</a><a href="https://www.linkedin.com/in/stephenkurzman" target="_blank" rel="noopener">LinkedIn</a></div></footer>
   </div>
+  <script src="site.js" defer></script>
 </body>
 </html>
