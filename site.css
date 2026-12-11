@@ -199,7 +199,7 @@ html.lightbox-open { overflow: hidden; }
   .menu-toggle:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
   header { position: sticky; }
   .site-menu { position: absolute; left: 0; right: 0; top: 100%; background: #fff; box-shadow: 0 0 0 100vmax #fff; clip-path: inset(0 -100vmax -100vmax); border-top: 1px solid var(--rule); max-height: calc(100dvh - 72px); overflow-y: auto; }
-  .site-menu-inner { padding: 22px 0 32px; }
+  .site-menu-inner { padding: 26px 18px 36px; }
   .site-menu-label { font-size: 12px; letter-spacing: .16em; color: var(--muted); margin: 0 0 6px; }
   .site-menu ul { list-style: none; margin: 0 0 26px; padding: 0; }
   .site-menu li a { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 0; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; font-size: 17px; line-height: 1.3; }
